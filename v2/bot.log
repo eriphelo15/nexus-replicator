@@ -2541,3 +2541,5 @@
 2026-11-29 22:37:12 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-11-29 22:37:12 venta $5.91 de t6oqQHFx… (15.9 s tras él; precio -32.9% frente al suyo) · resultado -3.74 $
 2026-11-29 22:37:13 escuchando 1 cartera(s)
+2026-11-29 22:42:14 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-11-29 22:42:16 escuchando 1 cartera(s)
