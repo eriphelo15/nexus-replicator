@@ -2448,3 +2448,5 @@
 2026-11-29 00:03:37 venta $14.33 de 7ANMUA6V… (13.0 s tras él; precio -23.7% frente al suyo) · resultado -12.68 $
 2026-11-29 00:05:58 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-11-29 00:05:59 escuchando 1 cartera(s)
+2026-11-29 00:46:20 modo simulado · cartera del bot simulado · capital $5000
+2026-11-29 00:46:20 escuchando 1 cartera(s)
