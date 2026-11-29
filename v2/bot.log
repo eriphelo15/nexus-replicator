@@ -2457,3 +2457,5 @@
 2026-11-29 03:05:33 venta $17.51 de 65iH8k73… (11.1 s tras él; precio +0.5% frente al suyo) · resultado -1.88 $
 2026-11-29 03:05:34 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-11-29 03:05:38 escuchando 1 cartera(s)
+2026-11-29 03:29:59 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-11-29 03:30:03 escuchando 1 cartera(s)
