@@ -9,10 +9,15 @@
    "tokens": 249372.675652,
    "coste": 38.587839428282564,
    "decimales": 6
+  },
+  "D5cxcn2MWkVaaovhpMCN6P7Eb6zvAPQ9iFS7DvWPuT5p": {
+   "tokens": 340803.227642,
+   "coste": 19.293919714141285,
+   "decimales": 6
   }
  },
- "dia": "2026-11-29",
- "realizado_dia": -29.39728146363366,
+ "dia": "2026-11-30",
+ "realizado_dia": 0.0,
  "pausado": false,
  "ventas_pendientes": {}
 }
