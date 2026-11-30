@@ -1501,3 +1501,7 @@
 2026-11-30 15:10:02 f838 cierra XTEN +408.1 -> +0 @ 0.129939 (53 $) realizado +1.91 $ [fill]
 2026-11-30 15:27:15 f53c cierra BTC +0.01477 -> +0 @ 58634.9 (866 $) realizado -1.40 $ [fill]
 2026-11-30 15:29:50 f838 abre XTEN +0 -> +328.2 @ 0.118675 (39 $) realizado +0.00 $ [fill]
+2026-11-30 16:29:33 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-11-30 16:29:33 escuchando 10 traders
+2026-11-30 16:35:28 f838 ajusta XTEN +328.2 -> +772 @ 0.148525 (66 $) realizado +0.00 $ [fill]
+2026-11-30 16:36:53 d469 abre xyz:ANT +0 -> -52.44 @ 98.517 (5,166 $) realizado +0.00 $ [fill]
