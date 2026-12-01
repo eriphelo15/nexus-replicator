@@ -1536,3 +1536,6 @@
 2026-12-01 07:16:32 838d abre BTC +0 -> +0.01311 @ 60633.3 (795 $) realizado +0.00 $ [fill]
 2026-12-01 08:19:08 f838 ajusta ZEC +0.5949 -> +0.3014 @ 841.988 (247 $) realizado +33.35 $ [fill]
 2026-12-01 08:28:33 f838 abre VVV +0 -> -2.324 @ 25.9837 (60 $) realizado +0.00 $ [fill]
+2026-12-01 09:30:50 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-01 09:30:50 escuchando 10 traders
+2026-12-01 09:40:01 838d ajusta BTC +0.01311 -> +0.01484 @ 61271.7 (106 $) realizado +0.00 $ [fill]
