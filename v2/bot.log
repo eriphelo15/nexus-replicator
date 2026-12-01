@@ -2712,3 +2712,5 @@
 2026-12-01 18:21:48 impacto 50.0% demasiado alto en 2tHu2hyT
 2026-12-01 18:23:27 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-01 18:23:28 escuchando 1 cartera(s)
+2026-12-01 18:36:45 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-01 18:36:46 escuchando 1 cartera(s)
