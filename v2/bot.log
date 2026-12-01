@@ -2695,3 +2695,5 @@
 2026-12-01 15:34:35 impacto 5.5% demasiado alto en Bmg5a2f4
 2026-12-01 15:35:27 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-01 15:35:29 escuchando 1 cartera(s)
+2026-12-01 16:37:48 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-01 16:37:50 escuchando 1 cartera(s)
