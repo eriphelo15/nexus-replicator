@@ -1539,3 +1539,18 @@
 2026-12-01 09:30:50 modo simulado · capital 10000 $ · 10 traders · tamaño x3
 2026-12-01 09:30:50 escuchando 10 traders
 2026-12-01 09:40:01 838d ajusta BTC +0.01311 -> +0.01484 @ 61271.7 (106 $) realizado +0.00 $ [fill]
+2026-12-01 09:46:09 f53c ajusta XMR -0.4723 -> -0.4334 @ 389.144 (15 $) realizado +4.29 $ [fill]
+2026-12-01 09:47:34 f53c ajusta XMR -0.4334 -> -0.4143 @ 389.395 (7 $) realizado +2.11 $ [fill]
+2026-12-01 09:47:39 f53c ajusta XMR -0.4143 -> -0.3992 @ 389.395 (6 $) realizado +1.66 $ [fill]
+2026-12-01 09:47:41 f53c ajusta XMR -0.3992 -> -0.3863 @ 389.395 (5 $) realizado +1.43 $ [fill]
+2026-12-01 09:47:43 f53c ajusta XMR -0.3863 -> -0.3676 @ 389.395 (7 $) realizado +2.06 $ [fill]
+2026-12-01 09:47:51 f53c ajusta XMR -0.3676 -> -0.3475 @ 389.395 (8 $) realizado +2.22 $ [fill]
+2026-12-01 09:47:56 f53c ajusta XMR -0.3475 -> -0.3264 @ 389.395 (8 $) realizado +2.32 $ [fill]
+2026-12-01 09:48:13 f53c ajusta XMR -0.3264 -> -0.3048 @ 389.395 (8 $) realizado +2.38 $ [fill]
+2026-12-01 09:48:14 f53c ajusta XMR -0.3048 -> -0.2824 @ 389.395 (9 $) realizado +2.47 $ [fill]
+2026-12-01 09:48:19 f53c ajusta XMR -0.2824 -> -0.26 @ 389.395 (9 $) realizado +2.47 $ [fill]
+2026-12-01 09:48:22 f53c ajusta XMR -0.26 -> -0.246 @ 389.395 (5 $) realizado +1.54 $ [fill]
+2026-12-01 09:48:24 f53c ajusta XMR -0.246 -> -0.2301 @ 389.395 (6 $) realizado +1.75 $ [fill]
+2026-12-01 09:48:34 f53c ajusta XMR -0.2301 -> -0.2112 @ 389.395 (7 $) realizado +2.08 $ [fill]
+2026-12-01 09:48:37 f53c abre xyz:LLY +0 -> -0.09482 @ 1390.69 (132 $) realizado +0.00 $ [fill]
+2026-12-01 09:49:20 f53c cierra XMR -0.2112 -> +0 @ 389.893 (82 $) realizado +23.17 $ [fill]
