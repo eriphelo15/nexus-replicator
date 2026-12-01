@@ -2679,3 +2679,5 @@
 2026-12-01 03:16:21 venta $2.38 de FkP1aXNU… (11.2 s tras él; precio -7.0% frente al suyo) · resultado +0.26 $
 2026-12-01 03:16:24 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-01 03:16:25 escuchando 1 cartera(s)
+2026-12-01 03:49:34 modo simulado · cartera del bot simulado · capital $5000
+2026-12-01 03:49:35 escuchando 1 cartera(s)
