@@ -11,13 +11,13 @@
    "decimales": 6
   },
   "FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D": {
-   "tokens": 448157.603766,
-   "coste": 21.225419990723775,
+   "tokens": 403341.8433894069,
+   "coste": 19.102877991651724,
    "decimales": 6
   }
  },
  "dia": "2026-12-01",
- "realizado_dia": -13.156633928771159,
+ "realizado_dia": -12.90116592784321,
  "pausado": false,
  "ventas_pendientes": {}
 }
