@@ -2689,3 +2689,9 @@
 2026-12-01 15:10:17 escuchando 1 cartera(s)
 2026-12-01 15:23:53 impacto 5.2% demasiado alto en Bmg5a2f4
 2026-12-01 15:29:05 compra $1.93 de Bmg5a2f4… (16.7 s tras él; precio +3.9% frente al suyo)
+2026-12-01 15:31:49 compra $1.93 de Bmg5a2f4… (6.5 s tras él; precio -2.0% frente al suyo)
+2026-12-01 15:32:16 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-01 15:32:17 escuchando 1 cartera(s)
+2026-12-01 15:34:35 impacto 5.5% demasiado alto en Bmg5a2f4
+2026-12-01 15:35:27 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-01 15:35:29 escuchando 1 cartera(s)
