@@ -2672,3 +2672,5 @@
 2026-12-01 01:58:49 venta $15.63 de DKo57oeA… (3.3 s tras él; precio -6.9% frente al suyo) · resultado -13.31 $
 2026-12-01 02:00:54 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-01 02:00:55 escuchando 1 cartera(s)
+2026-12-01 02:16:40 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-01 02:16:42 escuchando 1 cartera(s)
