@@ -4,10 +4,15 @@
    "tokens": 89423.22706677087,
    "coste": 163.64957673444542,
    "decimales": 6
+  },
+  "DKo57oeA89eD1YLZv6R8Cfee8CP17XnoL8kAC9AUpump": {
+   "tokens": 412440.502125,
+   "coste": 57.88175912312994,
+   "decimales": 6
   }
  },
- "dia": "2026-11-30",
- "realizado_dia": -36.18820311383798,
+ "dia": "2026-12-01",
+ "realizado_dia": 0.0,
  "pausado": false,
  "ventas_pendientes": {}
 }
