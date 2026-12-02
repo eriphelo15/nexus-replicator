@@ -2794,3 +2794,5 @@
 2026-12-02 03:39:16 compra de EtzMaomH demasiado pequeña o límites llenos ($0.19)
 2026-12-02 03:39:16 compra de EtzMaomH demasiado pequeña o límites llenos ($0.19)
 2026-12-02 04:07:25 compra $1.93 de EtzMaomH… (0.8 s tras él; precio -0.8% frente al suyo)
+2026-12-02 07:18:51 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-02 07:18:52 escuchando 1 cartera(s)
