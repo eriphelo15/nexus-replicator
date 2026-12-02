@@ -2813,3 +2813,5 @@
 2026-12-02 13:53:50 venta $1.44 de EtzMaomH… (0.6 s tras él; precio +18.8% frente al suyo) · resultado -2.42 $
 2026-12-02 13:54:08 compra de FiZoArfg demasiado pequeña o límites llenos ($0.19)
 2026-12-02 13:54:14 compra de FiZoArfg demasiado pequeña o límites llenos ($0.19)
+2026-12-02 16:11:01 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-02 16:11:03 escuchando 1 cartera(s)
