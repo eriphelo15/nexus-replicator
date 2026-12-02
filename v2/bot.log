@@ -2815,3 +2815,5 @@
 2026-12-02 13:54:14 compra de FiZoArfg demasiado pequeña o límites llenos ($0.19)
 2026-12-02 16:11:01 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-02 16:11:03 escuchando 1 cartera(s)
+2026-12-02 19:32:18 modo simulado · cartera del bot simulado · capital $5000
+2026-12-02 19:32:24 escuchando 1 cartera(s)
