@@ -2768,3 +2768,5 @@
 2026-12-01 23:43:00 escuchando 1 cartera(s)
 2026-12-01 23:57:26 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-01 23:57:27 escuchando 1 cartera(s)
+2026-12-02 00:17:58 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-02 00:17:59 escuchando 1 cartera(s)
