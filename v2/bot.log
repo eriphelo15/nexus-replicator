@@ -2796,3 +2796,5 @@
 2026-12-02 04:07:25 compra $1.93 de EtzMaomH… (0.8 s tras él; precio -0.8% frente al suyo)
 2026-12-02 07:18:51 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-02 07:18:52 escuchando 1 cartera(s)
+2026-12-02 08:11:17 modo simulado · cartera del bot simulado · capital $5000
+2026-12-02 08:11:18 escuchando 1 cartera(s)
