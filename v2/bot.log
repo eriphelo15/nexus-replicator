@@ -2876,3 +2876,6 @@
 2026-12-03 18:18:35 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-03 18:18:36 impacto 10.1% demasiado alto en B4vMztqx
 2026-12-03 18:18:36 escuchando 1 cartera(s)
+2026-12-03 18:26:31 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-03 18:26:32 escuchando 1 cartera(s)
+2026-12-03 18:26:38 compra $1.93 de B4vMztqx… (14.7 s tras él; precio +4.6% frente al suyo)
