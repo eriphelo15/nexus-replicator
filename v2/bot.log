@@ -2879,3 +2879,6 @@
 2026-12-03 18:26:31 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-03 18:26:32 escuchando 1 cartera(s)
 2026-12-03 18:26:38 compra $1.93 de B4vMztqx… (14.7 s tras él; precio +4.6% frente al suyo)
+2026-12-03 18:50:22 compra de B4vMztqx demasiado pequeña o límites llenos ($0.19)
+2026-12-03 18:50:23 compra de B4vMztqx demasiado pequeña o límites llenos ($0.19)
+2026-12-03 18:50:24 compra de B4vMztqx demasiado pequeña o límites llenos ($0.19)
