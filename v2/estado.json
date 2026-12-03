@@ -1,8 +1,8 @@
 {
  "posiciones": {
   "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj": {
-   "tokens": 502840.205005,
-   "coste": 46.70800097627233,
+   "tokens": 278730.5975211715,
+   "coste": 25.89082752642342,
    "decimales": 6
   },
   "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": {
@@ -17,7 +17,7 @@
   }
  },
  "dia": "2026-12-03",
- "realizado_dia": 26.890810641327498,
+ "realizado_dia": 32.822473191478586,
  "pausado": false,
  "ventas_pendientes": {}
 }
