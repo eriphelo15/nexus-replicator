@@ -16,18 +16,18 @@
    "decimales": 6
   },
   "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": {
-   "tokens": 3.394441119,
-   "coste": 173.64527742727154,
+   "tokens": 2.2766390305809465,
+   "coste": 116.46324157876282,
    "decimales": 9
   },
   "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": {
-   "tokens": 329496.575215,
-   "coste": 121.3345439303258,
+   "tokens": 432781.990459,
+   "coste": 178.75225412793412,
    "decimales": 6
   }
  },
  "dia": "2026-12-03",
- "realizado_dia": 53.46294719355132,
+ "realizado_dia": 53.7098573450426,
  "pausado": false,
  "ventas_pendientes": {}
 }
