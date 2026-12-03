@@ -1894,3 +1894,9 @@
 2026-12-03 21:10:23 838d abre HYPE +0 -> +0.5828 @ 63.8451 (37 $) realizado +0.00 $ [fill]
 2026-12-03 21:12:55 838d abre ZEC +0 -> +0.599 @ 933.459 (559 $) realizado +0.00 $ [fill]
 2026-12-03 21:13:36 escuchando 10 traders
+2026-12-03 21:16:34 92ec abre xyz:SNDK +0 -> -0.4038 @ 103.345 (42 $) realizado +0.00 $ [fill]
+2026-12-03 21:16:34 92ec ajusta xyz:SNDK -0.4038 -> -0.4531 @ 103.345 (5 $) realizado +0.00 $ [fill]
+2026-12-03 21:16:36 92ec ajusta xyz:SNDK -0.4531 -> -3.409 @ 103.345 (305 $) realizado +0.00 $ [fill]
+2026-12-03 21:18:00 838d cierra HYPE +0.5828 -> +0 @ 64.2116 (37 $) realizado +0.21 $ [fill]
+2026-12-03 21:18:27 838d cierra BTC +0.02344 -> +0 @ 52599 (1,233 $) realizado -23.59 $ [fill]
+2026-12-03 21:18:36 838d ajusta ZEC +0.599 -> +0.8067 @ 944.075 (196 $) realizado +0.00 $ [fill]
