@@ -2892,3 +2892,6 @@
 2026-12-03 19:41:32 compra $9.65 de 7K52aYQW… (3.3 s tras él; precio +4.5% frente al suyo)
 2026-12-03 19:41:33 compra $9.65 de 7K52aYQW… (2.2 s tras él; precio +2.6% frente al suyo)
 2026-12-03 19:41:33 compra $9.65 de 7K52aYQW… (1.8 s tras él; precio +0.9% frente al suyo)
+2026-12-03 21:51:26 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-03 21:51:28 escuchando 1 cartera(s)
+2026-12-03 21:52:03 venta $8.47 de 4ZKxbtKD… (0.7 s tras él; precio -7.8% frente al suyo) · resultado -25.14 $
