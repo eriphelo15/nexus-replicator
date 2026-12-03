@@ -2822,3 +2822,11 @@
 2026-12-03 01:12:39 escuchando 1 cartera(s)
 2026-12-03 01:44:15 compra de FiZoArfg demasiado pequeña o límites llenos ($0.19)
 2026-12-03 01:51:33 impacto 16.6% demasiado alto en 79hQSeQt
+2026-12-03 04:57:17 compra $27.41 de 4ZKxbtKD… (2.1 s tras él; precio +67.5% frente al suyo)
+2026-12-03 04:57:35 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-03 04:57:36 escuchando 1 cartera(s)
+2026-12-03 04:57:52 compra $19.29 de 4ZKxbtKD… (0.9 s tras él; precio +2.1% frente al suyo)
+2026-12-03 04:58:38 venta $10.08 de Bmg5a2f4… (2.4 s tras él; precio -10.8% frente al suyo) · resultado -13.07 $
+2026-12-03 04:58:45 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-03 04:58:46 escuchando 1 cartera(s)
+2026-12-03 04:59:05 compra $103.25 de 8TiMkgvs… (1.3 s tras él; precio +0.2% frente al suyo)

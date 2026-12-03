@@ -1,13 +1,18 @@
 {
  "posiciones": {
-  "Bmg5a2f4qWkkftSavq9w4fdn1aNkEnKERguLm7bKdyRj": {
-   "tokens": 173207.442611,
-   "coste": 23.152703656969543,
+  "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj": {
+   "tokens": 502840.205005,
+   "coste": 46.70800097627233,
+   "decimales": 6
+  },
+  "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": {
+   "tokens": 308664.105624,
+   "coste": 103.25122369756394,
    "decimales": 6
   }
  },
- "dia": "2026-12-02",
- "realizado_dia": -2.4219089428282574,
+ "dia": "2026-12-03",
+ "realizado_dia": -13.068691656969543,
  "pausado": false,
  "ventas_pendientes": {}
 }
