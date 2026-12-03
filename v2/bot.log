@@ -2837,3 +2837,7 @@
 2026-12-03 05:41:51 compra de 4ZKxbtKD demasiado pequeña o límites llenos ($0.19)
 2026-12-03 05:41:53 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-03 05:41:54 escuchando 1 cartera(s)
+2026-12-03 05:47:13 venta $14.13 de 8TiMkgvs… (6.1 s tras él; precio -0.8% frente al suyo) · resultado +6.39 $
+2026-12-03 05:47:17 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-03 05:47:19 escuchando 1 cartera(s)
+2026-12-03 05:49:38 impacto 7.2% demasiado alto en 7RDvypx3
