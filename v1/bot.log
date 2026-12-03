@@ -1802,3 +1802,5 @@
 2026-12-03 15:19:21 03ef cierra BTC +5.918e-05 -> +0 @ 53923 (3 $) realizado +0.06 $ [fill]
 2026-12-03 15:19:21 03ef abre BTC +0 -> +0.0001479 @ 53962 (8 $) realizado +0.00 $ [fill]
 2026-12-03 15:20:12 03ef cierra BTC +0.0001479 -> +0 @ 53768.6 (8 $) realizado -0.03 $ [revisión: él ya no la tiene]
+2026-12-03 15:27:44 escuchando 10 traders
+2026-12-03 15:32:00 d469 cierra BTC -0.07633 -> +0 @ 53978 (4,120 $) realizado +196.53 $ [fill]
