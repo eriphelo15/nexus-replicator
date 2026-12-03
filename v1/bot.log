@@ -1670,3 +1670,12 @@
 2026-12-03 11:05:34 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-03 11:05:36 escuchando 10 traders
 2026-12-03 11:11:39 escuchando 10 traders
+2026-12-03 11:51:36 f53c abre VVV +0 -> +0.4692 @ 21.3106 (10 $) realizado +0.00 $ [fill]
+2026-12-03 11:51:36 f53c ajusta VVV +0.4692 -> +1.106 @ 21.3106 (14 $) realizado +0.00 $ [fill]
+2026-12-03 11:52:29 f53c ajusta VVV +1.106 -> +1.385 @ 21.4022 (6 $) realizado +0.00 $ [fill]
+2026-12-03 11:52:29 f53c ajusta VVV +1.385 -> +2.374 @ 21.4107 (21 $) realizado +0.00 $ [fill]
+2026-12-03 11:52:30 f53c ajusta VVV +2.374 -> +2.651 @ 21.4107 (6 $) realizado +0.00 $ [fill]
+2026-12-03 11:52:32 f53c ajusta VVV +2.651 -> +2.886 @ 21.4107 (5 $) realizado +0.00 $ [fill]
+2026-12-03 11:52:33 f53c ajusta VVV +2.886 -> +3.402 @ 21.4107 (11 $) realizado +0.00 $ [fill]
+2026-12-03 11:52:35 f53c ajusta VVV +3.402 -> +3.693 @ 21.4107 (6 $) realizado +0.00 $ [fill]
+2026-12-03 11:52:36 f53c ajusta VVV +3.693 -> +3.927 @ 21.4107 (5 $) realizado +0.00 $ [fill]
