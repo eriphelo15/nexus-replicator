@@ -6,8 +6,8 @@
    "decimales": 6
   },
   "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": {
-   "tokens": 104174.13564811759,
-   "coste": 34.84728799793371,
+   "tokens": 52087.06782406842,
+   "coste": 17.42364399897008,
    "decimales": 6
   },
   "4P3P7tpnditdU6oJh2xEc6nm4jVhMSNnFrGKqezvHtb3": {
@@ -27,7 +27,7 @@
   }
  },
  "dia": "2026-12-03",
- "realizado_dia": 51.20615676627978,
+ "realizado_dia": 140.81083876731614,
  "pausado": false,
  "ventas_pendientes": {}
 }
