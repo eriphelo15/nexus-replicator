@@ -2841,3 +2841,8 @@
 2026-12-03 05:47:17 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-03 05:47:19 escuchando 1 cartera(s)
 2026-12-03 05:49:38 impacto 7.2% demasiado alto en 7RDvypx3
+2026-12-03 05:55:07 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-03 05:55:08 escuchando 1 cartera(s)
+2026-12-03 05:56:02 compra de 4ZKxbtKD demasiado pequeña o límites llenos ($0.19)
+2026-12-03 05:56:04 compra de 4ZKxbtKD demasiado pequeña o límites llenos ($0.19)
+2026-12-03 06:01:42 compra $2.89 de 4P3P7tpn… (5.0 s tras él; precio +318.3% frente al suyo)
