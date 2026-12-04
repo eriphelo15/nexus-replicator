@@ -5,11 +5,6 @@
    "coste": 304.1627322698526,
    "decimales": 6
   },
-  "52a6B3qpwGN9daQBTu8kvbXQVgThuiGMJE1mmCEgpump": {
-   "tokens": 249577.763504,
-   "coste": 91.01427068983483,
-   "decimales": 6
-  },
   "7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU": {
    "tokens": 34220.63743761,
    "coste": 111.90473434201947,
@@ -22,7 +17,7 @@
   }
  },
  "dia": "2026-12-04",
- "realizado_dia": -45.179344308160154,
+ "realizado_dia": -88.86827199799498,
  "pausado": false,
  "ventas_pendientes": {}
 }
