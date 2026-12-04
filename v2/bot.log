@@ -2945,3 +2945,7 @@
 2026-12-04 20:15:57 escuchando 1 cartera(s)
 2026-12-04 20:36:58 compra $9.65 de 7ZxujMku… (3.8 s tras él; precio +64.4% frente al suyo)
 2026-12-04 20:36:59 compra $9.65 de 7ZxujMku… (4.2 s tras él; precio +12.7% frente al suyo)
+2026-12-04 21:01:52 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-04 21:01:55 escuchando 1 cartera(s)
+2026-12-04 21:04:37 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-04 21:04:40 escuchando 1 cartera(s)
