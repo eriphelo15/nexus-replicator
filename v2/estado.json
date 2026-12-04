@@ -6,14 +6,19 @@
    "decimales": 6
   },
   "52a6B3qpwGN9daQBTu8kvbXQVgThuiGMJE1mmCEgpump": {
-   "tokens": 239645.24286600002,
-   "coste": 87.15548674700656,
+   "tokens": 249577.763504,
+   "coste": 91.01427068983483,
    "decimales": 6
   },
   "GyLuCXcH18a2D44cfXZs1GUghxxbktLUnEzXTFdRpump": {
    "tokens": 324515.327387,
    "coste": 44.37601534252495,
    "decimales": 6
+  },
+  "7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU": {
+   "tokens": 19722.10315752,
+   "coste": 86.82263871363578,
+   "decimales": 8
   }
  },
  "dia": "2026-12-04",
