@@ -1995,3 +1995,5 @@
 2026-12-04 10:25:13 03ef ajusta BTC +0.0001569 -> +3.924e-05 @ 51471.3 (6 $) realizado +0.02 $ [fill]
 2026-12-04 10:25:49 03ef cierra BTC +3.924e-05 -> +0 @ 51474.2 (2 $) realizado +0.01 $ [fill]
 2026-12-04 10:29:47 f838 ajusta BTC +0.0366 -> +0.02742 @ 51661.6 (474 $) realizado +11.33 $ [fill]
+2026-12-04 11:15:42 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-04 11:15:42 escuchando 10 traders
