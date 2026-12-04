@@ -14,15 +14,10 @@
    "tokens": 324515.327387,
    "coste": 44.37601534252495,
    "decimales": 6
-  },
-  "3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq": {
-   "tokens": 154704.8123595,
-   "coste": 9.64695985707064,
-   "decimales": 6
   }
  },
  "dia": "2026-12-04",
- "realizado_dia": -8.233321108564567,
+ "realizado_dia": -10.030998965635206,
  "pausado": false,
  "ventas_pendientes": {}
 }
