@@ -2360,3 +2360,11 @@
 2026-12-05 07:42:00 838d ajusta HYPE +10.35 -> +12.06 @ 59.815 (102 $) realizado +0.00 $ [fill]
 2026-12-05 07:52:02 838d abre BTC +0 -> +0.009262 @ 44888.3 (416 $) realizado +0.00 $ [fill]
 2026-12-05 08:28:00 838d cierra BTC +0.009262 -> +0 @ 44859.6 (415 $) realizado -0.27 $ [fill]
+2026-12-05 08:39:37 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-05 08:39:39 conexión perdida (InvalidStatus); reconecto en 2 s
+2026-12-05 08:39:41 conexión perdida (InvalidStatus); reconecto en 4 s
+2026-12-05 08:39:45 conexión perdida (InvalidStatus); reconecto en 8 s
+2026-12-05 08:39:53 conexión perdida (InvalidStatus); reconecto en 16 s
+2026-12-05 08:40:10 conexión perdida (InvalidStatus); reconecto en 30 s
+2026-12-05 08:40:40 conexión perdida (InvalidStatus); reconecto en 30 s
+2026-12-05 08:41:10 escuchando 10 traders
