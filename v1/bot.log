@@ -2325,3 +2325,8 @@
 2026-12-05 02:43:15 838d abre BTC +0 -> +0.004256 @ 43706.8 (186 $) realizado +0.00 $ [fill]
 2026-12-05 02:43:18 838d ajusta BTC +0.004256 -> +0.008504 @ 43691.8 (186 $) realizado +0.00 $ [fill]
 2026-12-05 04:16:04 escuchando 10 traders
+2026-12-05 04:16:44 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-05 04:16:44 escuchando 10 traders
+2026-12-05 04:26:03 838d cierra BTC +0.008504 -> +0 @ 44674.5 (380 $) realizado +8.29 $ [fill]
+2026-12-05 04:26:12 838d cierra ZEC +0.6164 -> +0 @ 847.776 (523 $) realizado +17.16 $ [fill]
+2026-12-05 04:26:34 838d cierra HYPE +17.4 -> +0 @ 60.2275 (1,048 $) realizado +42.56 $ [fill]
