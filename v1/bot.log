@@ -2391,3 +2391,5 @@
 2026-12-05 10:46:40 838d ajusta ZEC +0.382 -> +0.7555 @ 831.694 (311 $) realizado +0.00 $ [fill]
 2026-12-05 11:36:11 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-05 11:36:12 escuchando 10 traders
+2026-12-05 11:55:43 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-05 11:55:44 escuchando 10 traders
