@@ -2369,3 +2369,5 @@
 2026-12-05 08:40:40 conexión perdida (InvalidStatus); reconecto en 30 s
 2026-12-05 08:41:10 escuchando 10 traders
 2026-12-05 09:08:22 838d abre ZEC +0 -> +0.382 @ 823.927 (315 $) realizado +0.00 $ [fill]
+2026-12-05 09:18:51 838d abre BTC +0 -> +0.006809 @ 44680.7 (304 $) realizado +0.00 $ [fill]
+2026-12-05 09:19:02 838d ajusta BTC +0.006809 -> +0.009066 @ 44696.4 (101 $) realizado +0.00 $ [fill]
