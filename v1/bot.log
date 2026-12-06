@@ -2501,3 +2501,6 @@
 2026-12-06 13:01:54 838d abre ENA +0 -> +2029 @ 0.0939319 (191 $) realizado +0.00 $ [fill]
 2026-12-06 13:52:46 838d ajusta ENA +2029 -> +4136 @ 0.0932557 (197 $) realizado +0.00 $ [fill]
 2026-12-06 13:52:57 838d ajusta ZEC +0.2343 -> +0.462 @ 810.181 (184 $) realizado +0.00 $ [fill]
+2026-12-06 14:18:52 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-06 14:18:52 escuchando 10 traders
+2026-12-06 14:27:57 838d cierra ZEC +0.462 -> +0 @ 836.719 (387 $) realizado +11.92 $ [fill]
