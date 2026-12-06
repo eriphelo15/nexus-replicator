@@ -16,8 +16,8 @@
    "decimales": 6
   },
   "CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r": {
-   "tokens": 379355.2567450001,
-   "coste": 36.65844745686844,
+   "tokens": 400421.8232810001,
+   "coste": 38.587839428282564,
    "decimales": 6
   },
   "6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ": {
@@ -26,8 +26,8 @@
    "decimales": 6
   }
  },
- "dia": "2026-12-05",
- "realizado_dia": -35.34680294232277,
+ "dia": "2026-12-06",
+ "realizado_dia": 0.0,
  "pausado": false,
  "ventas_pendientes": {}
 }
