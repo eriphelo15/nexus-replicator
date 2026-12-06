@@ -10,24 +10,19 @@
    "coste": 111.90473434201947,
    "decimales": 8
   },
-  "6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ": {
-   "tokens": 10476.32564450028,
-   "coste": 0.96469598570709,
-   "decimales": 6
-  },
   "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump": {
    "tokens": 83367.014518,
    "coste": 327.99663514040185,
    "decimales": 6
   },
-  "5Sa6dUUcwmWPdqGMX4yDuLour7gh1VdbQ6npBNznaUiC": {
-   "tokens": 192972.029641,
-   "coste": 9.646959857070643,
+  "94qLLqCr19BjKvZnpN3ga6VeTToqNfmK27mCNutxpump": {
+   "tokens": 312967.90645,
+   "coste": 17.364527742727155,
    "decimales": 6
   }
  },
  "dia": "2026-12-06",
- "realizado_dia": -38.15463758499932,
+ "realizado_dia": -43.990233427777056,
  "pausado": false,
  "ventas_pendientes": {}
 }
