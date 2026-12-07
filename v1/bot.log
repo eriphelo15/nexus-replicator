@@ -2559,3 +2559,5 @@
 2026-12-07 06:48:13 03ef ajusta BTC +0.007229 -> +0.007051 @ 48399.8 (9 $) realizado +0.44 $ [fill]
 2026-12-07 07:12:39 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-07 07:12:41 escuchando 10 traders
+2026-12-07 07:20:05 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-07 07:20:06 escuchando 10 traders
