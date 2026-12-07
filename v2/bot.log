@@ -3073,3 +3073,5 @@
 2026-12-07 18:38:14 escuchando 1 cartera(s)
 2026-12-07 18:39:51 modo simulado · cartera del bot simulado · capital $5000
 2026-12-07 18:39:57 escuchando 1 cartera(s)
+2026-12-07 19:00:26 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-07 19:00:27 escuchando 1 cartera(s)
