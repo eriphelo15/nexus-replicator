@@ -2684,3 +2684,6 @@
 2026-12-07 18:40:49 modo simulado · capital 10000 $ · 10 traders · tamaño x3
 2026-12-07 18:40:49 escuchando 10 traders
 2026-12-07 21:30:23 escuchando 10 traders
+2026-12-07 21:34:05 2312 abre SOL +0 -> -11.07 @ 59.5267 (659 $) realizado +0.00 $ [fill]
+2026-12-07 21:34:18 2312 ajusta SOL -11.07 -> -22.14 @ 59.5295 (659 $) realizado +0.00 $ [fill]
+2026-12-07 21:34:58 2312 abre ETH +0 -> +1.361 @ 1453.02 (1,978 $) realizado +0.00 $ [fill]
