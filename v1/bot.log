@@ -2592,3 +2592,4 @@
 2026-12-07 10:38:50 838d abre HYPE +0 -> +4.853 @ 61.1441 (297 $) realizado +0.00 $ [fill]
 2026-12-07 10:56:06 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-07 10:56:07 escuchando 10 traders
+2026-12-07 11:15:42 838d cierra HYPE +4.853 -> +0 @ 61.258 (297 $) realizado +0.55 $ [fill]
