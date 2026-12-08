@@ -26,9 +26,10 @@ class Bot:
         self.s = s; self.precios = {}; self.capital_suyo = {}; self.vistos = set()
         if os.path.exists(EST):
             e = json.load(open(EST)); self.porc = e["porciones"]; self.ignorar = e["ignorar"]; self.dia = e.get("dia")
+            self.retirados = e.get("retirados", {})
         else:
             self.porc = {t: {"caja": CFG["capital_usd"] * v["peso"], "pos": {}} for t, v in T.items()}
-            self.ignorar = None; self.dia = None
+            self.ignorar = None; self.dia = None; self.retirados = {}
         for t, v in T.items():
             self.porc.setdefault(t, {"caja": CFG["capital_usd"] * v["peso"], "pos": {}})
 
@@ -46,7 +47,7 @@ class Bot:
         except Exception: pass
 
     def guardar(self):
-        json.dump({"porciones": self.porc, "ignorar": self.ignorar, "dia": self.dia}, open(EST + ".tmp", "w"), indent=1)
+        json.dump({"porciones": self.porc, "ignorar": self.ignorar, "dia": self.dia, "retirados": self.retirados}, open(EST + ".tmp", "w"), indent=1)
         os.replace(EST + ".tmp", EST)
 
     def capital(self, t, px=None):
@@ -177,15 +178,23 @@ class Bot:
             if n % 30 == 0: await self.refrescar_capitales()
             if n % 10 == 0:
                 fila = {T[t]["nombre"]: round(self.capital(t), 2) for t in T}
-                total = round(sum(fila.values()), 2); nuevo = not os.path.exists(RES)
+                total = round(sum(fila.values()) + sum(r["capital"] for r in self.retirados.values()), 2)
+                # capital aportado: el de los traders activos más el que tuvieron los retirados
+                aportado = CFG["capital_usd"] * sum(v["peso"] for v in T.values()) + sum(r.get("aportado", 0) for r in self.retirados.values())
+                cab = ["ts", "total", "aportado"] + list(fila)
+                if os.path.exists(RES):
+                    with open(RES) as f: actual = f.readline().strip().split(",")
+                    if actual != cab:     # cambió la lista de traders: se archiva el resumen anterior
+                        os.replace(RES, RES.replace(".csv", time.strftime("_hasta_%Y%m%d_%H%M.csv", time.gmtime())))
+                nuevo = not os.path.exists(RES)
                 with open(RES, "a", newline="") as f:
                     w = csv.writer(f)
-                    if nuevo: w.writerow(["ts", "total"] + list(fila))
-                    w.writerow([time.strftime("%Y-%m-%d %H:%M", time.gmtime()), total] + list(fila.values()))
+                    if nuevo: w.writerow(cab)
+                    w.writerow([time.strftime("%Y-%m-%d %H:%M", time.gmtime()), total, round(aportado, 2)] + list(fila.values()))
                 hoy = time.strftime("%Y-%m-%d", time.gmtime())
                 if self.dia and self.dia != hoy:
                     mejor = sorted(fila.items(), key=lambda x: -x[1])
-                    await self.aviso("Perps: resumen diario", f"Total {total:,.0f} $ ({total / CFG['capital_usd'] - 1:+.1%}) · "
+                    await self.aviso("Perps: resumen diario", f"Total {total:,.0f} $ ({total / aportado - 1:+.1%}) · "
                                      + " · ".join(f"{k} {v:,.0f}" for k, v in mejor))
                 self.dia = hoy; self.guardar()
             n += 1; await asyncio.sleep(60)
@@ -203,6 +212,24 @@ class Bot:
                 self.ignorar[t] = list(pos.keys())
             log("posiciones previas (no se copian): " + ", ".join(f"{T[t]['nombre']}={len(v)}" for t, v in self.ignorar.items()))
             self.guardar()
+        # traders retirados de la configuración: su porción se valora a precio de mercado y queda fija en el total
+        for t in [t for t in self.porc if t not in T]:
+            valor = self.capital(t)
+            self.retirados[t] = {"nombre": t[2:6], "capital": round(valor, 2), "aportado": CFG["capital_usd"] * 0.1, "fecha": time.strftime("%Y-%m-%d %H:%M", time.gmtime()),
+                                 "posiciones_cerradas": {c: q for c, (q, _) in self.porc[t]["pos"].items()}}
+            del self.porc[t]; self.ignorar.pop(t, None)
+            log(f"retirado {t[2:6]}: porción cerrada a precio de mercado con {valor:,.2f} $")
+        # traders nuevos: sus posiciones abiertas al entrar no se copian
+        nuevos = [t for t in T if t not in self.ignorar]
+        if nuevos:
+            dexes = [""] + [d["name"] for d in (await self.info({"type": "perpDexs"}) or []) if d]
+            for t in nuevos:
+                pos = None
+                while pos is None:
+                    pos = await self.posiciones_trader(t, dexes)
+                    if pos is None: await asyncio.sleep(5)
+                self.ignorar[t] = list(pos.keys()); log(f"nuevo trader {T[t]['nombre']}: {len(pos)} posiciones previas (no se copian)")
+        self.guardar()
         log(f"modo simulado · capital {CFG['capital_usd']} $ · {len(T)} traders · tamaño x{CFG.get('multiplicador', 1)}")
         await asyncio.gather(self.escuchar(), self.revisar(), self.periodico())
 
