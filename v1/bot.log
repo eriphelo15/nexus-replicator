@@ -2698,3 +2698,7 @@
 2026-12-08 10:49:00 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-08 10:49:02 escuchando 10 traders
 2026-12-08 11:21:08 f838 ajusta XTEN +2021 -> +2321 @ 0.131498 (39 $) realizado +0.00 $ [fill]
+2026-12-08 11:52:09 retirado 838d: porción cerrada a precio de mercado con 670.79 $
+2026-12-08 11:52:12 nuevo trader jade: 4 posiciones previas (no se copian)
+2026-12-08 11:52:12 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-08 11:52:12 escuchando 10 traders

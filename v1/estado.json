@@ -130,10 +130,6 @@
     ]
    }
   },
-  "0x838d8e13ec1010e7851b3dc333699db885f2520c": {
-   "caja": 670.7925890344718,
-   "pos": {}
-  },
   "0x92ec1dd166d6271a4f2780e8223d00f4ba3d3f44": {
    "caja": 925.8160381738583,
    "pos": {
@@ -142,6 +138,10 @@
      103.34475
     ]
    }
+  },
+  "0xab18e2c525025d7d447f9a5ac236ed0d85735ddc": {
+   "caja": 1000.0,
+   "pos": {}
   }
  },
  "ignorar": {
@@ -159,8 +159,22 @@
    "xyz:GOOGL"
   ],
   "0xf83858e57d9f804f5ca1603bce82558119aeac7b": [],
-  "0x838d8e13ec1010e7851b3dc333699db885f2520c": [],
-  "0x92ec1dd166d6271a4f2780e8223d00f4ba3d3f44": []
+  "0x92ec1dd166d6271a4f2780e8223d00f4ba3d3f44": [],
+  "0xab18e2c525025d7d447f9a5ac236ed0d85735ddc": [
+   "ZEC",
+   "xyz:XYZ100",
+   "xyz:GOLD",
+   "xyz:SP500"
+  ]
  },
- "dia": "2026-12-08"
+ "dia": "2026-12-08",
+ "retirados": {
+  "0x838d8e13ec1010e7851b3dc333699db885f2520c": {
+   "nombre": "838d",
+   "capital": 670.79,
+   "aportado": 1000.0,
+   "fecha": "2026-12-08 11:52",
+   "posiciones_cerradas": {}
+  }
+ }
 }
