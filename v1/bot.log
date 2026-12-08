@@ -2711,3 +2711,5 @@
 2026-12-08 15:40:57 92ec cierra xyz:SNDK -3.656 -> +0 @ 86.5727 (316 $) realizado +61.31 $ [fill]
 2026-12-08 16:06:09 jade abre BTC +0 -> -0.004293 @ 46195.9 (198 $) realizado +0.00 $ [fill]
 2026-12-08 16:44:50 d469 cierra BTC -0.07691 -> +0 @ 46491.8 (3,576 $) realizado +63.23 $ [fill]
+2026-12-08 17:32:32 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-08 17:32:33 escuchando 10 traders
