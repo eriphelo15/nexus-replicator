@@ -42,7 +42,8 @@ def velas(coin, t0, t1):
 
 def precio(coin, t, fallback):
     ts, cs = _velas.get(coin, ([], []))
-    i = bisect.bisect_right(ts, t) - 1
+    # cierre de la última vela ya terminada (antes se usaba el cierre de la vela en curso: veía el futuro)
+    i = bisect.bisect_right(ts, t) - 2
     return cs[i] if i >= 0 else fallback
 
 

@@ -55,10 +55,12 @@ class Bot:
         return v
 
     async def posiciones_trader(self, t, dexes):
+        """Posiciones del trader en esos dexes, o None si alguna consulta falla (nunca 'sin posiciones' por error)."""
         out = {}
         for d in dexes:
-            r = await self.info({"type": "clearinghouseState", "user": t, **({"dex": d} if d else {})}) or {}
-            for a in r.get("assetPositions", []):
+            r = await self.info({"type": "clearinghouseState", "user": t, **({"dex": d} if d else {})})
+            if not isinstance(r, dict) or "assetPositions" not in r: return None
+            for a in r["assetPositions"]:
                 q = float(a["position"]["szi"])
                 if q: out[a["position"]["coin"]] = q
         return out
@@ -111,7 +113,8 @@ class Bot:
         if c in ign:
             if abs(suya) < 1e-12: ign.remove(c); self.guardar()
             return
-        px = float(f["px"]); cap = self.capital(t); k = cap / self.capital_suyo.get(t, 1e18)
+        px = float(f["px"]); self.precios[c] = px          # precio fresco: los medios se refrescan cada 60 s
+        cap = self.capital(t); k = cap / self.capital_suyo.get(t, 1e18)
         objetivo = suya * k * CFG.get("multiplicador", 1)
         # tope de apalancamiento de la porción
         otras = sum(abs(q) * self.precios.get(cc, e) for cc, (q, e) in self.porc[t]["pos"].items() if cc != c)
@@ -145,16 +148,27 @@ class Bot:
                 await asyncio.sleep(espera); espera = min(espera * 2, 30)
 
     async def revisar(self):
-        """Cada 5 min: si el trader ya no tiene la posición que copiamos (fill perdido), la cerramos."""
+        """Cada 5 min: si el trader ya no tiene la posición que copiamos (fill perdido), la cerramos.
+        Solo con respuesta válida de la API y si se confirma en dos revisiones seguidas (antes, un fallo de la
+        API se leía como 'sin posiciones' y cerraba posiciones que el trader seguía teniendo)."""
+        sospechas = set()
         while True:
             await asyncio.sleep(300)
             for t, p in self.porc.items():
                 if not p["pos"]: continue
                 suyas = await self.posiciones_trader(t, {dex_de(c) for c in p["pos"]})
+                if suyas is None:
+                    log(f"revisión de {T[t]['nombre']} omitida: la API no respondió bien"); continue
                 for c, (q, _) in list(p["pos"].items()):
                     s = suyas.get(c, 0.0)
                     if s == 0 or s * q < 0:
-                        self.operar(t, c, 0.0, self.precios.get(c, p["pos"][c][1]), "revisión: él ya no la tiene")
+                        if (t, c) in sospechas:
+                            sospechas.discard((t, c))
+                            self.operar(t, c, 0.0, self.precios.get(c, p["pos"][c][1]), "revisión: él ya no la tiene")
+                        else:
+                            sospechas.add((t, c))
+                    else:
+                        sospechas.discard((t, c))
 
     async def periodico(self):
         n = 0
@@ -181,7 +195,12 @@ class Bot:
         if self.ignorar is None:
             dexes = [""] + [d["name"] for d in (await self.info({"type": "perpDexs"}) or []) if d]
             self.ignorar = {}
-            for t in T: self.ignorar[t] = list((await self.posiciones_trader(t, dexes)).keys())
+            for t in T:
+                pos = None
+                while pos is None:
+                    pos = await self.posiciones_trader(t, dexes)
+                    if pos is None: log(f"posiciones previas de {T[t]['nombre']}: la API falló, reintento"); await asyncio.sleep(5)
+                self.ignorar[t] = list(pos.keys())
             log("posiciones previas (no se copian): " + ", ".join(f"{T[t]['nombre']}={len(v)}" for t, v in self.ignorar.items()))
             self.guardar()
         log(f"modo simulado · capital {CFG['capital_usd']} $ · {len(T)} traders · tamaño x{CFG.get('multiplicador', 1)}")

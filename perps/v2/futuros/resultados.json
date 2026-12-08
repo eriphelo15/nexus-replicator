@@ -1,0 +1,1172 @@
+{
+ "0xe31501c472d557bfa145ce105d325fb2dd4cb867": {
+  "dir": "0xe31501c472d557bfa145ce105d325fb2dd4cb867",
+  "fills_mercados": 2077,
+  "cierres": 1349,
+  "wr": 0.465,
+  "pf": 1.55,
+  "dias_act": 10,
+  "dias_pos": 0.6,
+  "meses_act": 2,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 134.9,
+  "dur_h": 2.53,
+  "copia_ret": -0.048,
+  "copia_dd": 0.048
+ },
+ "0x1081e214bd6f0137234b92432d9b6033b88965b7": {
+  "dir": "0x1081e214bd6f0137234b92432d9b6033b88965b7",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xab81fef97356d57cd30f8ceb15285b988682c608": {
+  "dir": "0xab81fef97356d57cd30f8ceb15285b988682c608",
+  "fills_mercados": 622,
+  "cierres": 280,
+  "wr": 0.925,
+  "pf": 1.96,
+  "dias_act": 32,
+  "dias_pos": 0.75,
+  "meses_act": 4,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 8.8,
+  "dur_h": 4.13,
+  "copia_ret": -0.148,
+  "copia_dd": 0.191
+ },
+ "0x42bc06d636e9a9a93edb1ddf781ee97821a73946": {
+  "dir": "0x42bc06d636e9a9a93edb1ddf781ee97821a73946",
+  "fills_mercados": 6835,
+  "cierres": 3631,
+  "wr": 0.903,
+  "pf": 21.72,
+  "dias_act": 11,
+  "dias_pos": 0.818,
+  "meses_act": 2,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 330.1,
+  "dur_h": 99.91,
+  "copia_ret": 0.213,
+  "copia_dd": 0.06
+ },
+ "0xb4f1d3e5153599cd9f59c686dbee4262ac87d75c": {
+  "dir": "0xb4f1d3e5153599cd9f59c686dbee4262ac87d75c",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xc5ed4501500fcbfb2b88fb7f0aa52f834ed44346": {
+  "dir": "0xc5ed4501500fcbfb2b88fb7f0aa52f834ed44346",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xa522301c25e833b75b223a21a7f528eef9862d0e": {
+  "dir": "0xa522301c25e833b75b223a21a7f528eef9862d0e",
+  "fills_mercados": 835,
+  "cierres": 322,
+  "wr": 0.901,
+  "pf": 1.45,
+  "dias_act": 29,
+  "dias_pos": 0.586,
+  "meses_act": 4,
+  "meses_pos_mkt": 0.75,
+  "cierres_dia": 11.1,
+  "dur_h": 4.73,
+  "copia_ret": -0.21,
+  "copia_dd": 0.233
+ },
+ "0x9dead8fffcbf130e7658f672d2c081d91178d617": {
+  "dir": "0x9dead8fffcbf130e7658f672d2c081d91178d617",
+  "fills_mercados": 5777,
+  "cierres": 4289,
+  "wr": 0.816,
+  "pf": 5.32,
+  "dias_act": 7,
+  "dias_pos": 0.571,
+  "meses_act": 2,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 612.7,
+  "dur_h": null,
+  "copia_ret": -0.052,
+  "copia_dd": 0.1
+ },
+ "0xf5a523b171032c060d49c39fbf2e9bec473e1286": {
+  "dir": "0xf5a523b171032c060d49c39fbf2e9bec473e1286",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x838d8e13ec1010e7851b3dc333699db885f2520c": {
+  "dir": "0x838d8e13ec1010e7851b3dc333699db885f2520c",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xab5e6f394951c28ab1873007e373202689cdbec3": {
+  "dir": "0xab5e6f394951c28ab1873007e373202689cdbec3",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x8bcf7a888c66f635ac4a2caf42a8dd12a3b20b14": {
+  "dir": "0x8bcf7a888c66f635ac4a2caf42a8dd12a3b20b14",
+  "fills_mercados": 128,
+  "cierres": 58,
+  "wr": 0.793,
+  "pf": 6.5,
+  "dias_act": 8,
+  "dias_pos": 0.5,
+  "meses_act": 1,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 7.2,
+  "dur_h": 1.27,
+  "copia_ret": 0.003,
+  "copia_dd": 0.005
+ },
+ "0x4c6d679eac539bf7c5a0b7ebd8949ae93b1e5ee9": {
+  "dir": "0x4c6d679eac539bf7c5a0b7ebd8949ae93b1e5ee9",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x0a391e4fbc2098dc4aab762880e510049dd66312": {
+  "dir": "0x0a391e4fbc2098dc4aab762880e510049dd66312",
+  "fills_mercados": 8,
+  "cierres": 4
+ },
+ "0x3895d155b005191686476a39580d43258a518e46": {
+  "dir": "0x3895d155b005191686476a39580d43258a518e46",
+  "fills_mercados": 40,
+  "cierres": 35,
+  "wr": 0.343,
+  "pf": 0.21,
+  "dias_act": 3,
+  "dias_pos": 0.333,
+  "meses_act": 2,
+  "meses_pos_mkt": 0.5,
+  "cierres_dia": 11.7,
+  "dur_h": 0.06,
+  "copia_ret": -0.003,
+  "copia_dd": 0.005
+ },
+ "0x7ab12f7a0925ef24927343d47199e75a91fc78aa": {
+  "dir": "0x7ab12f7a0925ef24927343d47199e75a91fc78aa",
+  "fills_mercados": 86,
+  "cierres": 68,
+  "wr": 0.515,
+  "pf": 0.53,
+  "dias_act": 7,
+  "dias_pos": 0.429,
+  "meses_act": 2,
+  "meses_pos_mkt": 0.5,
+  "cierres_dia": 9.7,
+  "dur_h": 0.01,
+  "copia_ret": -0.001,
+  "copia_dd": 0.002
+ },
+ "0xeac842b2214cfece3f0d288293da19f408d91ede": {
+  "dir": "0xeac842b2214cfece3f0d288293da19f408d91ede",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xab959f9c71723d621f887217e691908eda4ec74e": {
+  "dir": "0xab959f9c71723d621f887217e691908eda4ec74e",
+  "fills_mercados": 1830,
+  "cierres": 973,
+  "wr": 0.673,
+  "pf": 1.71,
+  "dias_act": 60,
+  "dias_pos": 0.583,
+  "meses_act": 4,
+  "meses_pos_mkt": 0.5,
+  "cierres_dia": 16.2,
+  "dur_h": 0.98,
+  "copia_ret": -0.469,
+  "copia_dd": 0.48
+ },
+ "0x2291a8376fbefdd4847a3c47992f0ee650427d81": {
+  "dir": "0x2291a8376fbefdd4847a3c47992f0ee650427d81",
+  "fills_mercados": 49,
+  "cierres": 34,
+  "wr": 0.647,
+  "pf": 18.42,
+  "dias_act": 4,
+  "dias_pos": 0.25,
+  "meses_act": 3,
+  "meses_pos_mkt": 0.333,
+  "cierres_dia": 8.5,
+  "dur_h": 0.01,
+  "copia_ret": -0.006,
+  "copia_dd": 0.033
+ },
+ "0x83d65728033855dc74b99e9149a12570c14cc850": {
+  "dir": "0x83d65728033855dc74b99e9149a12570c14cc850",
+  "fills_mercados": 986,
+  "cierres": 885,
+  "wr": 0.418,
+  "pf": 5.2,
+  "dias_act": 14,
+  "dias_pos": 0.571,
+  "meses_act": 2,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 63.2,
+  "dur_h": 0.42,
+  "copia_ret": -0.001,
+  "copia_dd": 0.016
+ },
+ "0xf739da6d5b1340c1c70d9994b2edb877c930c8dc": {
+  "dir": "0xf739da6d5b1340c1c70d9994b2edb877c930c8dc",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x8da9e2e97cfea9006512d9f25757e9c0a4982bfd": {
+  "dir": "0x8da9e2e97cfea9006512d9f25757e9c0a4982bfd",
+  "fills_mercados": 135,
+  "cierres": 80,
+  "wr": 0.5,
+  "pf": 0.35,
+  "dias_act": 11,
+  "dias_pos": 0.364,
+  "meses_act": 3,
+  "meses_pos_mkt": 0.667,
+  "cierres_dia": 7.3,
+  "dur_h": 0.01,
+  "copia_ret": -0.157,
+  "copia_dd": 0.159
+ },
+ "0x3ae8ab3abc0632b782a8746a012edf37994346d6": {
+  "dir": "0x3ae8ab3abc0632b782a8746a012edf37994346d6",
+  "fills_mercados": 130,
+  "cierres": 28
+ },
+ "0xe03ba8a86e41227edf7d0ef9cd31fa4c50deed11": {
+  "dir": "0xe03ba8a86e41227edf7d0ef9cd31fa4c50deed11",
+  "fills_mercados": 598,
+  "cierres": 200,
+  "wr": 0.805,
+  "pf": 1.2,
+  "dias_act": 8,
+  "dias_pos": 0.75,
+  "meses_act": 3,
+  "meses_pos_mkt": 0.667,
+  "cierres_dia": 25.0,
+  "dur_h": 13.7,
+  "copia_ret": -0.191,
+  "copia_dd": 0.21
+ },
+ "0xac142fee46f8dacbfef23e1e41d79f1f7233487e": {
+  "dir": "0xac142fee46f8dacbfef23e1e41d79f1f7233487e",
+  "fills_mercados": 45,
+  "cierres": 11
+ },
+ "0x8bae3527e5a33fa0cf184f37bc112d071463ab6d": {
+  "dir": "0x8bae3527e5a33fa0cf184f37bc112d071463ab6d",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x2b219e4e11590d9484509c4659b50fe2a6f01a10": {
+  "dir": "0x2b219e4e11590d9484509c4659b50fe2a6f01a10",
+  "fills_mercados": 143,
+  "cierres": 26
+ },
+ "0x8cbe593aa5b6fffb5254429d1812abdbd1f06959": {
+  "dir": "0x8cbe593aa5b6fffb5254429d1812abdbd1f06959",
+  "fills_mercados": 1021,
+  "cierres": 380,
+  "wr": 0.811,
+  "pf": 2.57,
+  "dias_act": 38,
+  "dias_pos": 0.842,
+  "meses_act": 4,
+  "meses_pos_mkt": 0.5,
+  "cierres_dia": 10.0,
+  "dur_h": 0.26,
+  "copia_ret": -0.226,
+  "copia_dd": 0.258
+ },
+ "0xcb02837caaee310c178501855b63bf7f4f4b1f8b": {
+  "dir": "0xcb02837caaee310c178501855b63bf7f4f4b1f8b",
+  "fills_mercados": 105,
+  "cierres": 76,
+  "wr": 1.0,
+  "pf": null,
+  "dias_act": 8,
+  "dias_pos": 1.0,
+  "meses_act": 4,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 9.5,
+  "dur_h": 0.0,
+  "copia_ret": 0.019,
+  "copia_dd": 0.013
+ },
+ "0x378defc39d5dcdfbecd4f1673a5e228f992fc08e": {
+  "dir": "0x378defc39d5dcdfbecd4f1673a5e228f992fc08e",
+  "fills_mercados": 1053,
+  "cierres": 292,
+  "wr": 0.949,
+  "pf": 4.24,
+  "dias_act": 16,
+  "dias_pos": 0.875,
+  "meses_act": 4,
+  "meses_pos_mkt": 0.75,
+  "cierres_dia": 18.2,
+  "dur_h": 1.72,
+  "copia_ret": -0.079,
+  "copia_dd": 0.112
+ },
+ "0x3e781befd071c59d820725f70ce109298f750706": {
+  "dir": "0x3e781befd071c59d820725f70ce109298f750706",
+  "fills_mercados": 515,
+  "cierres": 261,
+  "wr": 0.625,
+  "pf": 1.78,
+  "dias_act": 3,
+  "dias_pos": 0.667,
+  "meses_act": 1,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 87.0,
+  "dur_h": null,
+  "copia_ret": -0.0,
+  "copia_dd": 0.0
+ },
+ "0x71cfa5e263e866f7961091e01ebc5a2d11616c20": {
+  "dir": "0x71cfa5e263e866f7961091e01ebc5a2d11616c20",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x5b4de68d586678c9ddb21d7a655fbf61957cbba2": {
+  "dir": "0x5b4de68d586678c9ddb21d7a655fbf61957cbba2",
+  "fills_mercados": 3,
+  "cierres": 1
+ },
+ "0xe799f6e2414c60340ebd1e1613f7a9b1857d2af3": {
+  "dir": "0xe799f6e2414c60340ebd1e1613f7a9b1857d2af3",
+  "fills_mercados": 749,
+  "cierres": 3
+ },
+ "0x2400019975136af54c0d51d1f2f2b9b0f60d8aca": {
+  "dir": "0x2400019975136af54c0d51d1f2f2b9b0f60d8aca",
+  "fills_mercados": 79,
+  "cierres": 46,
+  "wr": 0.783,
+  "pf": 2.38,
+  "dias_act": 8,
+  "dias_pos": 0.75,
+  "meses_act": 3,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 5.8,
+  "dur_h": 0.02,
+  "copia_ret": -0.022,
+  "copia_dd": 0.022
+ },
+ "0xa1654cd855e60d55f8065ff22b450f657b159d41": {
+  "dir": "0xa1654cd855e60d55f8065ff22b450f657b159d41",
+  "fills_mercados": 3,
+  "cierres": 2
+ },
+ "0x1ac7f5d81b4521efd034cff1a1b7f4ef9ac9b4dd": {
+  "dir": "0x1ac7f5d81b4521efd034cff1a1b7f4ef9ac9b4dd",
+  "fills_mercados": 130,
+  "cierres": 89,
+  "wr": 0.562,
+  "pf": 1.46,
+  "dias_act": 21,
+  "dias_pos": 0.381,
+  "meses_act": 3,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 4.2,
+  "dur_h": 0.25,
+  "copia_ret": -0.216,
+  "copia_dd": 0.221
+ },
+ "0xb854f7f40f0f3e1801fb6d8828b6f6dd97ebf33b": {
+  "dir": "0xb854f7f40f0f3e1801fb6d8828b6f6dd97ebf33b",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x581796f091e9304d7796a86916886d95fa544dad": {
+  "dir": "0x581796f091e9304d7796a86916886d95fa544dad",
+  "fills_mercados": 53,
+  "cierres": 29
+ },
+ "0xe6fe2362f915d627ecbf401b0ceef3dd2b2b79bd": {
+  "dir": "0xe6fe2362f915d627ecbf401b0ceef3dd2b2b79bd",
+  "fills_mercados": 97,
+  "cierres": 56,
+  "wr": 0.732,
+  "pf": 61.19,
+  "dias_act": 9,
+  "dias_pos": 0.556,
+  "meses_act": 4,
+  "meses_pos_mkt": 0.75,
+  "cierres_dia": 6.2,
+  "dur_h": 0.0,
+  "copia_ret": -0.004,
+  "copia_dd": 0.022
+ },
+ "0x29e1b9269d5f36d6e3e32ddb678bc99bb64ae415": {
+  "dir": "0x29e1b9269d5f36d6e3e32ddb678bc99bb64ae415",
+  "fills_mercados": 51,
+  "cierres": 28
+ },
+ "0x94b227df8fe384dfa9273334c72e5efbf934599e": {
+  "dir": "0x94b227df8fe384dfa9273334c72e5efbf934599e",
+  "fills_mercados": 139,
+  "cierres": 68,
+  "wr": 0.882,
+  "pf": 108.43,
+  "dias_act": 5,
+  "dias_pos": 0.8,
+  "meses_act": 2,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 13.6,
+  "dur_h": null,
+  "copia_ret": 0.004,
+  "copia_dd": 0.01
+ },
+ "0x16a74c5c09ae0d63e6f46daecf783e7033856fec": {
+  "dir": "0x16a74c5c09ae0d63e6f46daecf783e7033856fec",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x7a9f3a323dbeefecded2432e00cc2e53bfdf9977": {
+  "dir": "0x7a9f3a323dbeefecded2432e00cc2e53bfdf9977",
+  "fills_mercados": 53,
+  "cierres": 0
+ },
+ "0xc9186f29695cfe18b79e6a8ebf1be13905cac077": {
+  "dir": "0xc9186f29695cfe18b79e6a8ebf1be13905cac077",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xe00f0d90bc976c311a7f22cbb728d8629ccd5394": {
+  "dir": "0xe00f0d90bc976c311a7f22cbb728d8629ccd5394",
+  "fills_mercados": 176,
+  "cierres": 119,
+  "wr": 0.437,
+  "pf": 1.13,
+  "dias_act": 14,
+  "dias_pos": 0.286,
+  "meses_act": 4,
+  "meses_pos_mkt": 0.25,
+  "cierres_dia": 8.5,
+  "dur_h": 137.52,
+  "copia_ret": -0.003,
+  "copia_dd": 0.003
+ },
+ "0x9221a960277fe388b899f58117aa9bd298463002": {
+  "dir": "0x9221a960277fe388b899f58117aa9bd298463002",
+  "fills_mercados": 43,
+  "cierres": 2
+ },
+ "0xe928927c0a4086909a753a6a85a5f9296d9826e8": {
+  "dir": "0xe928927c0a4086909a753a6a85a5f9296d9826e8",
+  "fills_mercados": 30,
+  "cierres": 25
+ },
+ "0xb13380849b95f9c890987016f1565d1ac2d96b2e": {
+  "dir": "0xb13380849b95f9c890987016f1565d1ac2d96b2e",
+  "fills_mercados": 60,
+  "cierres": 57,
+  "wr": 1.0,
+  "pf": null,
+  "dias_act": 1,
+  "dias_pos": 1.0,
+  "meses_act": 1,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 57.0,
+  "dur_h": 0.01,
+  "copia_ret": 0.0,
+  "copia_dd": 0.008
+ },
+ "0x03ef8f736498047c3349bb2c18311d1bb4a79054": {
+  "dir": "0x03ef8f736498047c3349bb2c18311d1bb4a79054",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xbd7b48a5f74fec74643899795b6964a8fac7e69a": {
+  "dir": "0xbd7b48a5f74fec74643899795b6964a8fac7e69a",
+  "fills_mercados": 57,
+  "cierres": 32,
+  "wr": 1.0,
+  "pf": null,
+  "dias_act": 6,
+  "dias_pos": 1.0,
+  "meses_act": 4,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 5.3,
+  "dur_h": 0.0,
+  "copia_ret": -0.016,
+  "copia_dd": 0.018
+ },
+ "0x23b4564f88b0173243fbc6282e62088dbeb53651": {
+  "dir": "0x23b4564f88b0173243fbc6282e62088dbeb53651",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x779e5e469d5de3a13e563f736ffcf47ebe5584c5": {
+  "dir": "0x779e5e469d5de3a13e563f736ffcf47ebe5584c5",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x68c151a40b08c6d059d8eddfc0c57e18325c9e38": {
+  "dir": "0x68c151a40b08c6d059d8eddfc0c57e18325c9e38",
+  "fills_mercados": 401,
+  "cierres": 236,
+  "wr": 0.165,
+  "pf": 0.15,
+  "dias_act": 14,
+  "dias_pos": 0.286,
+  "meses_act": 2,
+  "meses_pos_mkt": 0.0,
+  "cierres_dia": 16.9,
+  "dur_h": 9.12,
+  "copia_ret": -0.154,
+  "copia_dd": 0.195
+ },
+ "0xfdbaa5eee7cdf45eec3a71a672065a67191fda7a": {
+  "dir": "0xfdbaa5eee7cdf45eec3a71a672065a67191fda7a",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x77c1dca853d201165f6d8bbc66c7758bf620cff2": {
+  "dir": "0x77c1dca853d201165f6d8bbc66c7758bf620cff2",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x69b05701f8175c276ecd0138387a197948e240bb": {
+  "dir": "0x69b05701f8175c276ecd0138387a197948e240bb",
+  "fills_mercados": 9,
+  "cierres": 8
+ },
+ "0xe06532a98a541b48f6330d2dd88e2b4b96010d6b": {
+  "dir": "0xe06532a98a541b48f6330d2dd88e2b4b96010d6b",
+  "fills_mercados": 121,
+  "cierres": 43,
+  "wr": 0.744,
+  "pf": 1.73,
+  "dias_act": 5,
+  "dias_pos": 0.4,
+  "meses_act": 2,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 8.6,
+  "dur_h": 142.24,
+  "copia_ret": -0.057,
+  "copia_dd": 0.119
+ },
+ "0x79bf662bb50bea267adf5499f730d2488d85411f": {
+  "dir": "0x79bf662bb50bea267adf5499f730d2488d85411f",
+  "fills_mercados": 90,
+  "cierres": 43,
+  "wr": 0.512,
+  "pf": 1.45,
+  "dias_act": 30,
+  "dias_pos": 0.533,
+  "meses_act": 4,
+  "meses_pos_mkt": 0.5,
+  "cierres_dia": 1.4,
+  "dur_h": 5.29,
+  "copia_ret": -0.043,
+  "copia_dd": 0.09
+ },
+ "0xe0afe5de6831901db80d7ca9d17475f78b1a870c": {
+  "dir": "0xe0afe5de6831901db80d7ca9d17475f78b1a870c",
+  "fills_mercados": 533,
+  "cierres": 162,
+  "wr": 0.636,
+  "pf": 1.25,
+  "dias_act": 35,
+  "dias_pos": 0.6,
+  "meses_act": 4,
+  "meses_pos_mkt": 0.5,
+  "cierres_dia": 4.6,
+  "dur_h": 51.56,
+  "copia_ret": -0.072,
+  "copia_dd": 0.093
+ },
+ "0x4ee9acbac31d1513428b9cc61aa07bf8f51eea64": {
+  "dir": "0x4ee9acbac31d1513428b9cc61aa07bf8f51eea64",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x7759d4dca0b4467314ba08d22dfdb6dac9c22a8b": {
+  "dir": "0x7759d4dca0b4467314ba08d22dfdb6dac9c22a8b",
+  "fills_mercados": 40,
+  "cierres": 29
+ },
+ "0x0c1a14341119c84ab0bc65910851d11eef8b46f4": {
+  "dir": "0x0c1a14341119c84ab0bc65910851d11eef8b46f4",
+  "fills_mercados": 10,
+  "cierres": 7
+ },
+ "0xbd6867df6ebfff36a40fbfc9383ae830eeb0a18f": {
+  "dir": "0xbd6867df6ebfff36a40fbfc9383ae830eeb0a18f",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xdf1cdd59b69ee403bc38c5ea4f33234f9bb5948d": {
+  "dir": "0xdf1cdd59b69ee403bc38c5ea4f33234f9bb5948d",
+  "fills_mercados": 610,
+  "cierres": 213,
+  "wr": 0.385,
+  "pf": 1.03,
+  "dias_act": 35,
+  "dias_pos": 0.343,
+  "meses_act": 3,
+  "meses_pos_mkt": 0.333,
+  "cierres_dia": 6.1,
+  "dur_h": 0.35,
+  "copia_ret": -0.458,
+  "copia_dd": 0.464
+ },
+ "0x8d7d49eb9715a93eef4843b357cad5f5b9be7bda": {
+  "dir": "0x8d7d49eb9715a93eef4843b357cad5f5b9be7bda",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xdb42ab87ac1f9f0d6d83dd82ff49137ab70f631d": {
+  "dir": "0xdb42ab87ac1f9f0d6d83dd82ff49137ab70f631d",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xad09b906938de88f3e0edc414b1850123d0e9443": {
+  "dir": "0xad09b906938de88f3e0edc414b1850123d0e9443",
+  "fills_mercados": 42,
+  "cierres": 16
+ },
+ "0x870f718a84843abc3e22412a9b4dc2924466d448": {
+  "dir": "0x870f718a84843abc3e22412a9b4dc2924466d448",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x6cd4af7ff851f524042feb123ec40d7ce8a27b4a": {
+  "dir": "0x6cd4af7ff851f524042feb123ec40d7ce8a27b4a",
+  "fills_mercados": 272,
+  "cierres": 99,
+  "wr": 0.798,
+  "pf": 10.35,
+  "dias_act": 19,
+  "dias_pos": 0.632,
+  "meses_act": 4,
+  "meses_pos_mkt": 0.75,
+  "cierres_dia": 5.2,
+  "dur_h": 25.52,
+  "copia_ret": 0.047,
+  "copia_dd": 0.109
+ },
+ "0x06b786a0d3dbc3e9f71e42a365800361f8006980": {
+  "dir": "0x06b786a0d3dbc3e9f71e42a365800361f8006980",
+  "fills_mercados": 37,
+  "cierres": 25
+ },
+ "0x9075c8f93cd30c1015e6fbe9718f0bf2dca4e2f0": {
+  "dir": "0x9075c8f93cd30c1015e6fbe9718f0bf2dca4e2f0",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xc9b21c274a570445c82179f5e8f6bdb1c9b0481e": {
+  "dir": "0xc9b21c274a570445c82179f5e8f6bdb1c9b0481e",
+  "fills_mercados": 78,
+  "cierres": 28
+ },
+ "0xa52507fc8e3f14c686b965e6b660267e86a6e1bd": {
+  "dir": "0xa52507fc8e3f14c686b965e6b660267e86a6e1bd",
+  "fills_mercados": 479,
+  "cierres": 469,
+  "wr": 0.996,
+  "pf": 1192.75,
+  "dias_act": 3,
+  "dias_pos": 1.0,
+  "meses_act": 2,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 156.3,
+  "dur_h": 34.0,
+  "copia_ret": -0.008,
+  "copia_dd": 0.018
+ },
+ "0xd440715f2ce6f7ed1924f282e0096c863e7049f7": {
+  "dir": "0xd440715f2ce6f7ed1924f282e0096c863e7049f7",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xf53cab0c6f25f48f985d1e2c40e03fc7c1963364": {
+  "dir": "0xf53cab0c6f25f48f985d1e2c40e03fc7c1963364",
+  "fills_mercados": 2,
+  "cierres": 2
+ },
+ "0xac5c66fbad98b49979cd1cbaa800ace76e947866": {
+  "dir": "0xac5c66fbad98b49979cd1cbaa800ace76e947866",
+  "fills_mercados": 48,
+  "cierres": 26
+ },
+ "0xd3d5228f4afea8a2c8417aa7f1af6f2b5277b153": {
+  "dir": "0xd3d5228f4afea8a2c8417aa7f1af6f2b5277b153",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x33433b869303070b3f8ac600e268ce134ca90a36": {
+  "dir": "0x33433b869303070b3f8ac600e268ce134ca90a36",
+  "fills_mercados": 688,
+  "cierres": 365,
+  "wr": 0.638,
+  "pf": 3.2,
+  "dias_act": 38,
+  "dias_pos": 0.763,
+  "meses_act": 4,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 9.6,
+  "dur_h": 24.16,
+  "copia_ret": -0.058,
+  "copia_dd": 0.238
+ },
+ "0x7b9f8e3ac2f6c61bd1cd28544428c68da1861733": {
+  "dir": "0x7b9f8e3ac2f6c61bd1cd28544428c68da1861733",
+  "fills_mercados": 50,
+  "cierres": 21
+ },
+ "0x870a4276a7770e7dec60e9582a034937ea2c98ba": {
+  "dir": "0x870a4276a7770e7dec60e9582a034937ea2c98ba",
+  "fills_mercados": 95,
+  "cierres": 59,
+  "wr": 0.492,
+  "pf": 0.4,
+  "dias_act": 3,
+  "dias_pos": 0.333,
+  "meses_act": 1,
+  "meses_pos_mkt": 0.0,
+  "cierres_dia": 19.7,
+  "dur_h": 0.05,
+  "copia_ret": -0.002,
+  "copia_dd": 0.002
+ },
+ "0xb2365a4b1e23ffe6d60ae1105658d5d0b2fa8297": {
+  "dir": "0xb2365a4b1e23ffe6d60ae1105658d5d0b2fa8297",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x8e7caac48ec38978960d485e65d0880628c3375f": {
+  "dir": "0x8e7caac48ec38978960d485e65d0880628c3375f",
+  "fills_mercados": 40,
+  "cierres": 21
+ },
+ "0x249161f12ffea65f52f3b3c56592c92676357448": {
+  "dir": "0x249161f12ffea65f52f3b3c56592c92676357448",
+  "fills_mercados": 29,
+  "cierres": 25
+ },
+ "0x1d417efad14171cd4777a99463096d3b89f62345": {
+  "dir": "0x1d417efad14171cd4777a99463096d3b89f62345",
+  "fills_mercados": 6,
+  "cierres": 5
+ },
+ "0xdaf9ff5428ad5ad9d76d0b06b02db75e193a529a": {
+  "dir": "0xdaf9ff5428ad5ad9d76d0b06b02db75e193a529a",
+  "fills_mercados": 201,
+  "cierres": 38,
+  "wr": 1.0,
+  "pf": null,
+  "dias_act": 6,
+  "dias_pos": 1.0,
+  "meses_act": 2,
+  "meses_pos_mkt": 1.0,
+  "cierres_dia": 6.3,
+  "dur_h": 124.15,
+  "copia_ret": -0.01,
+  "copia_dd": 0.019
+ },
+ "0x085114067dc0fda0b7040b21fb7d7bcdbc1d9af1": {
+  "dir": "0x085114067dc0fda0b7040b21fb7d7bcdbc1d9af1",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xbe3e185e5f0291a67130309ce9b30f4c529a5f64": {
+  "dir": "0xbe3e185e5f0291a67130309ce9b30f4c529a5f64",
+  "fills_mercados": 9,
+  "cierres": 5
+ },
+ "0xc7d3f8b3ea83e808b0d91a554c130870e1302d7c": {
+  "dir": "0xc7d3f8b3ea83e808b0d91a554c130870e1302d7c",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xc7aec2406d3b67cf635b9cf48361f888e75c920f": {
+  "dir": "0xc7aec2406d3b67cf635b9cf48361f888e75c920f",
+  "fills_mercados": 17,
+  "cierres": 9
+ },
+ "0x6bc1341f6b601a4325e076e59f852e993108020c": {
+  "dir": "0x6bc1341f6b601a4325e076e59f852e993108020c",
+  "fills_mercados": 26,
+  "cierres": 19
+ },
+ "0xa046c1c83a3b295ca99bb9efdd19836b12409373": {
+  "dir": "0xa046c1c83a3b295ca99bb9efdd19836b12409373",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x75f15ad634f336f63754254c0ea13d953cf6fc4e": {
+  "dir": "0x75f15ad634f336f63754254c0ea13d953cf6fc4e",
+  "fills_mercados": 369,
+  "cierres": 200,
+  "wr": 0.415,
+  "pf": 0.47,
+  "dias_act": 10,
+  "dias_pos": 0.3,
+  "meses_act": 2,
+  "meses_pos_mkt": 0.0,
+  "cierres_dia": 20.0,
+  "dur_h": 0.42,
+  "copia_ret": -0.011,
+  "copia_dd": 0.013
+ },
+ "0x79914208fc06eabb0a94e595c9a5f9da0551e3a2": {
+  "dir": "0x79914208fc06eabb0a94e595c9a5f9da0551e3a2",
+  "fills_mercados": 12,
+  "cierres": 6
+ },
+ "0x5e7348aa9ab8ddbc44e22f90a402ba4d996befdb": {
+  "dir": "0x5e7348aa9ab8ddbc44e22f90a402ba4d996befdb",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xd750d35610fa0c07190169e0003160574368827b": {
+  "dir": "0xd750d35610fa0c07190169e0003160574368827b",
+  "fills_mercados": 9,
+  "cierres": 4
+ },
+ "0x4d5f00be06f2b553738dc6f01bfa5f90601de925": {
+  "dir": "0x4d5f00be06f2b553738dc6f01bfa5f90601de925",
+  "fills_mercados": 15,
+  "cierres": 1
+ },
+ "0x84965752dc5abd206f1eeae2ff58b41e5e3c7806": {
+  "dir": "0x84965752dc5abd206f1eeae2ff58b41e5e3c7806",
+  "fills_mercados": 2,
+  "cierres": 1
+ },
+ "0x8d372a294b6fc180fdb516a0d02f996181cdfff2": {
+  "dir": "0x8d372a294b6fc180fdb516a0d02f996181cdfff2",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xe0db3ddacfa49a4f62189e9352f4bc351d45751f": {
+  "dir": "0xe0db3ddacfa49a4f62189e9352f4bc351d45751f",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xf83858e57d9f804f5ca1603bce82558119aeac7b": {
+  "dir": "0xf83858e57d9f804f5ca1603bce82558119aeac7b",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x21c4dbc1ba2c5973bc7036764e37b6cc396dbd57": {
+  "dir": "0x21c4dbc1ba2c5973bc7036764e37b6cc396dbd57",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x152468eef6d5d48a1ef03ade93deb9f9a6479b88": {
+  "dir": "0x152468eef6d5d48a1ef03ade93deb9f9a6479b88",
+  "fills_mercados": 20,
+  "cierres": 5
+ },
+ "0x8394ed6bbbac4aa0cd13a49d36e356fc2c538a9f": {
+  "dir": "0x8394ed6bbbac4aa0cd13a49d36e356fc2c538a9f",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x618d69438f6c5785a72d0024a8cb73b81c356e34": {
+  "dir": "0x618d69438f6c5785a72d0024a8cb73b81c356e34",
+  "fills_mercados": 38,
+  "cierres": 17
+ },
+ "0xd46979f07f5d1e86ae2dcc5e6e0f3af5fe270471": {
+  "dir": "0xd46979f07f5d1e86ae2dcc5e6e0f3af5fe270471",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x0b8a08e801552d0933ae0a951d2277786d466ed0": {
+  "dir": "0x0b8a08e801552d0933ae0a951d2277786d466ed0",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x01bb092c2e4fef1d68ef1ca66e9b1db29f0cf7b7": {
+  "dir": "0x01bb092c2e4fef1d68ef1ca66e9b1db29f0cf7b7",
+  "fills_mercados": 2,
+  "cierres": 1
+ },
+ "0xd9d870eea60fe5ee868b4f7c8227b422c8520f2f": {
+  "dir": "0xd9d870eea60fe5ee868b4f7c8227b422c8520f2f",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xb5cc3e3343b06e7a294e567cb1b47b56164b6a59": {
+  "dir": "0xb5cc3e3343b06e7a294e567cb1b47b56164b6a59",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x3f96c4df1e76902985d3dbd979af54b487f29671": {
+  "dir": "0x3f96c4df1e76902985d3dbd979af54b487f29671",
+  "fills_mercados": 10,
+  "cierres": 9
+ },
+ "0x36f25b73a5c1124c5e70b5d63af38972a1663b0c": {
+  "dir": "0x36f25b73a5c1124c5e70b5d63af38972a1663b0c",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x5174d4869d7b35a01bd48710b71c45e8bd7cc54f": {
+  "dir": "0x5174d4869d7b35a01bd48710b71c45e8bd7cc54f",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xb4f9a85a424daef309bf1a7ad3b8476554abfb00": {
+  "dir": "0xb4f9a85a424daef309bf1a7ad3b8476554abfb00",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x2604fe9dcc6b2df2c68ad45380bd6f908d412436": {
+  "dir": "0x2604fe9dcc6b2df2c68ad45380bd6f908d412436",
+  "fills_mercados": 18,
+  "cierres": 5
+ },
+ "0x68a82030ee49af0dd0d1880da1aa18e0e97f003c": {
+  "dir": "0x68a82030ee49af0dd0d1880da1aa18e0e97f003c",
+  "fills_mercados": 53,
+  "cierres": 29
+ },
+ "0x4e994d450c7c710ba4baeda5e249acc71f80aa1b": {
+  "dir": "0x4e994d450c7c710ba4baeda5e249acc71f80aa1b",
+  "fills_mercados": 2,
+  "cierres": 1
+ },
+ "0x1e5cf44f64a66dae56104ed91bf15f6147200ac1": {
+  "dir": "0x1e5cf44f64a66dae56104ed91bf15f6147200ac1",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xa4b00205646b41142f8aadacee815a98ecd3b35c": {
+  "dir": "0xa4b00205646b41142f8aadacee815a98ecd3b35c",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x1fd2166beff4b06230f053dd0de8a40cd925ff66": {
+  "dir": "0x1fd2166beff4b06230f053dd0de8a40cd925ff66",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x92ec1dd166d6271a4f2780e8223d00f4ba3d3f44": {
+  "dir": "0x92ec1dd166d6271a4f2780e8223d00f4ba3d3f44",
+  "fills_mercados": 9,
+  "cierres": 4
+ },
+ "0x238b5b075123792a906b8254511ab77958cc3a0b": {
+  "dir": "0x238b5b075123792a906b8254511ab77958cc3a0b",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x3999dfa662fd548950bbcb7d9fabedeba39456e6": {
+  "dir": "0x3999dfa662fd548950bbcb7d9fabedeba39456e6",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x9e0653ff7b7f600dcf2cdcdbad15863fc5c7693b": {
+  "dir": "0x9e0653ff7b7f600dcf2cdcdbad15863fc5c7693b",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xca7cd4c133338df50398d576c8cae48be76399a2": {
+  "dir": "0xca7cd4c133338df50398d576c8cae48be76399a2",
+  "fills_mercados": 221,
+  "cierres": 131,
+  "wr": 0.191,
+  "pf": 0.3,
+  "dias_act": 3,
+  "dias_pos": 0.333,
+  "meses_act": 2,
+  "meses_pos_mkt": 0.0,
+  "cierres_dia": 43.7,
+  "dur_h": 75.53,
+  "copia_ret": -0.024,
+  "copia_dd": 0.049
+ },
+ "0x121c93d3accf50bab046fe499fcefc07fbe6386a": {
+  "dir": "0x121c93d3accf50bab046fe499fcefc07fbe6386a",
+  "fills_mercados": 104,
+  "cierres": 66,
+  "wr": 0.864,
+  "pf": 2.4,
+  "dias_act": 20,
+  "dias_pos": 0.75,
+  "meses_act": 4,
+  "meses_pos_mkt": 0.75,
+  "cierres_dia": 3.3,
+  "dur_h": 0.01,
+  "copia_ret": -0.003,
+  "copia_dd": 0.03
+ },
+ "0x9eff7b0c989f52003c0868b5353290d277196e6d": {
+  "dir": "0x9eff7b0c989f52003c0868b5353290d277196e6d",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x1e5cfdb85df658a344b837344ea661bdd4c41692": {
+  "dir": "0x1e5cfdb85df658a344b837344ea661bdd4c41692",
+  "fills_mercados": 38,
+  "cierres": 28
+ },
+ "0xa4c3a8e640e220a0ab999af2f4da1e658d05b8a9": {
+  "dir": "0xa4c3a8e640e220a0ab999af2f4da1e658d05b8a9",
+  "fills_mercados": 321,
+  "cierres": 165,
+  "wr": 0.394,
+  "pf": 0.56,
+  "dias_act": 23,
+  "dias_pos": 0.609,
+  "meses_act": 4,
+  "meses_pos_mkt": 0.75,
+  "cierres_dia": 7.2,
+  "dur_h": 173.65,
+  "copia_ret": -0.044,
+  "copia_dd": 0.12
+ },
+ "0xe837770fc477522360cf620bc15ba34cb9e4a6d0": {
+  "dir": "0xe837770fc477522360cf620bc15ba34cb9e4a6d0",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xb552648f037b4c60ba9c237bb503735aed0db94e": {
+  "dir": "0xb552648f037b4c60ba9c237bb503735aed0db94e",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x2312171890250347dbf1b082bdf7950504909e92": {
+  "dir": "0x2312171890250347dbf1b082bdf7950504909e92",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xf80397386de0fd09e6fb3cc4d232bc954deb669c": {
+  "dir": "0xf80397386de0fd09e6fb3cc4d232bc954deb669c",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x8f308355ce0604dd4fd872309d5761167655b07c": {
+  "dir": "0x8f308355ce0604dd4fd872309d5761167655b07c",
+  "fills_mercados": 8,
+  "cierres": 4
+ },
+ "0x43fa26c444767ea3b82ad2f998bc995305823a32": {
+  "dir": "0x43fa26c444767ea3b82ad2f998bc995305823a32",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xa4178e3b8d7799cd472ceeb63b302b4a1344da19": {
+  "dir": "0xa4178e3b8d7799cd472ceeb63b302b4a1344da19",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x308c9d7a676f82aff1f5e40f0f82ca0e336bf674": {
+  "dir": "0x308c9d7a676f82aff1f5e40f0f82ca0e336bf674",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x9f70446ed1b0e0d1dea7cb62d3a20244b56544af": {
+  "dir": "0x9f70446ed1b0e0d1dea7cb62d3a20244b56544af",
+  "fills_mercados": 10,
+  "cierres": 7
+ },
+ "0xbf05192ab8cd05ce1baf15060dc579fd188fb9ce": {
+  "dir": "0xbf05192ab8cd05ce1baf15060dc579fd188fb9ce",
+  "fills_mercados": 2,
+  "cierres": 1
+ },
+ "0xbcd4071d023bf2aae484d724c130b5af6f0ca0d2": {
+  "dir": "0xbcd4071d023bf2aae484d724c130b5af6f0ca0d2",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x2c229d22b100a7beb69122eed721cee9b24011dd": {
+  "dir": "0x2c229d22b100a7beb69122eed721cee9b24011dd",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x0f82356d63863a3c83aa4cb6584e025f9a5c56c5": {
+  "dir": "0x0f82356d63863a3c83aa4cb6584e025f9a5c56c5",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x3dda84d7ca629758ada7523a694702061538f906": {
+  "dir": "0x3dda84d7ca629758ada7523a694702061538f906",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xf2df969f59b2c86e4b230da88918cdebcfc4ccbc": {
+  "dir": "0xf2df969f59b2c86e4b230da88918cdebcfc4ccbc",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x5ac264e03d94b837922ae3134a8efaa3df90eb93": {
+  "dir": "0x5ac264e03d94b837922ae3134a8efaa3df90eb93",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xb3162ca43d7455be5b4f6dbf3236435b709ed894": {
+  "dir": "0xb3162ca43d7455be5b4f6dbf3236435b709ed894",
+  "fills_mercados": 4,
+  "cierres": 4
+ },
+ "0xdb7cc8d3b4bfb4365f59f0f66cd8a84b74b29a5c": {
+  "dir": "0xdb7cc8d3b4bfb4365f59f0f66cd8a84b74b29a5c",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xf7300d1cb2fe7ab70423e4ab5a8a1c3183514ae8": {
+  "dir": "0xf7300d1cb2fe7ab70423e4ab5a8a1c3183514ae8",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x820f4aa68d10d955559f32f10b87b4828d91d342": {
+  "dir": "0x820f4aa68d10d955559f32f10b87b4828d91d342",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x6a32a55c7eb57cc6efd218e5590c10c330b0bc1c": {
+  "dir": "0x6a32a55c7eb57cc6efd218e5590c10c330b0bc1c",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x2b804617c6f63c040377e95bb276811747006f4b": {
+  "dir": "0x2b804617c6f63c040377e95bb276811747006f4b",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x278ef53af0444862e7b0f871ccb7c407a6bece93": {
+  "dir": "0x278ef53af0444862e7b0f871ccb7c407a6bece93",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x82b02bd42b8a837228181ea34bf0679a51a37e39": {
+  "dir": "0x82b02bd42b8a837228181ea34bf0679a51a37e39",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x0a3343b600d81cdaac131342652241cd32e14349": {
+  "dir": "0x0a3343b600d81cdaac131342652241cd32e14349",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0xe86f2426700e6e1d52aac402591622ad12aff442": {
+  "dir": "0xe86f2426700e6e1d52aac402591622ad12aff442",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x56cd86d6ef24a3f51ce6992b7f1db751b0a0276a": {
+  "dir": "0x56cd86d6ef24a3f51ce6992b7f1db751b0a0276a",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x1b1d2f7eae1ddab1db68efe680c3907f4081b4a2": {
+  "dir": "0x1b1d2f7eae1ddab1db68efe680c3907f4081b4a2",
+  "fills_mercados": 0,
+  "cierres": 0
+ },
+ "0x19ee3e62af18e85bf541eb890377469180678ca1": {
+  "dir": "0x19ee3e62af18e85bf541eb890377469180678ca1",
+  "fills_mercados": 0,
+  "cierres": 0
+ }
+}

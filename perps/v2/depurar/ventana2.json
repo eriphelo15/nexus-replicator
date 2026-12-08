@@ -1,0 +1,62 @@
+{
+ "8bae": {
+  "vivo": -0.0082,
+  "backtest": -0.0083,
+  "ops_vivo": 44,
+  "ops_bt": 46
+ },
+ "ca7c": {
+  "vivo": -0.2824,
+  "backtest": -0.2529,
+  "ops_vivo": 639,
+  "ops_bt": 637
+ },
+ "03ef": {
+  "vivo": 0.0261,
+  "backtest": 0.0171,
+  "ops_vivo": 223,
+  "ops_bt": 154
+ },
+ "69b0": {
+  "vivo": 0.7067,
+  "backtest": 0.58,
+  "ops_vivo": 205,
+  "ops_bt": 195
+ },
+ "2312": {
+  "vivo": 0.0131,
+  "backtest": 0.0131,
+  "ops_vivo": 18,
+  "ops_bt": 18
+ },
+ "d469": {
+  "vivo": -0.58,
+  "backtest": -0.5583,
+  "ops_vivo": 53,
+  "ops_bt": 53
+ },
+ "f53c": {
+  "vivo": -0.1068,
+  "backtest": -0.0397,
+  "ops_vivo": 208,
+  "ops_bt": 210
+ },
+ "f838": {
+  "vivo": 0.5524,
+  "backtest": 0.6249,
+  "ops_vivo": 325,
+  "ops_bt": 342
+ },
+ "838d": {
+  "vivo": -0.3292,
+  "backtest": -0.3423,
+  "ops_vivo": 539,
+  "ops_bt": 545
+ },
+ "92ec": {
+  "vivo": -0.0261,
+  "backtest": -0.0385,
+  "ops_vivo": 82,
+  "ops_bt": 82
+ }
+}
