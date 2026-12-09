@@ -2914,3 +2914,8 @@
 2026-12-09 12:35:44 69b0 ajusta BTC +0.06747 -> +0.1009 @ 48989.5 (1,637 $) realizado +0.00 $ [fill]
 2026-12-09 13:12:54 f838 cierra BTC +0.03997 -> +0 @ 49547.2 (1,980 $) realizado +90.28 $ [fill]
 2026-12-09 13:49:02 escuchando 10 traders
+2026-12-09 14:37:31 ca7c ajusta xyz:HO -233.9 -> -121.5 @ 3.41491 (384 $) realizado -4.71 $ [fill]
+2026-12-09 14:38:00 ca7c ajusta xyz:HO -121.5 -> -18.76 @ 3.41491 (351 $) realizado -4.30 $ [fill]
+2026-12-09 14:38:14 ca7c cierra xyz:HO -18.76 -> +0 @ 3.41491 (64 $) realizado -0.79 $ [fill]
+2026-12-09 14:39:15 03ef abre BTC +0 -> -0.001119 @ 49965 (56 $) realizado +0.00 $ [fill]
+2026-12-09 14:42:41 jade cierra xyz:SP500 -1.23 -> +0 @ 7283.24 (8,955 $) realizado -73.54 $ [fill]
