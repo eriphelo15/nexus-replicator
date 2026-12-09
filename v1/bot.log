@@ -2903,3 +2903,12 @@
 2026-12-09 10:33:53 escuchando 10 traders
 2026-12-09 10:47:21 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-09 10:47:23 escuchando 10 traders
+2026-12-09 12:34:26 69b0 abre BTC +0 -> +0.03376 @ 48982.5 (1,654 $) realizado +0.00 $ [fill]
+2026-12-09 12:34:27 69b0 ajusta BTC +0.03376 -> +0.03415 @ 48969.5 (19 $) realizado +0.00 $ [fill]
+2026-12-09 12:34:28 69b0 ajusta BTC +0.03415 -> +0.0347 @ 48969.5 (27 $) realizado +0.00 $ [fill]
+2026-12-09 12:34:28 69b0 ajusta BTC +0.0347 -> +0.03544 @ 48969.5 (36 $) realizado +0.00 $ [fill]
+2026-12-09 12:34:29 69b0 ajusta BTC +0.03544 -> +0.03573 @ 48969.5 (14 $) realizado +0.00 $ [fill]
+2026-12-09 12:34:29 69b0 ajusta BTC +0.03573 -> +0.03592 @ 48969.5 (9 $) realizado +0.00 $ [fill]
+2026-12-09 12:34:29 69b0 ajusta BTC +0.03592 -> +0.03606 @ 48969.5 (7 $) realizado +0.00 $ [fill]
+2026-12-09 12:34:30 69b0 ajusta BTC +0.03606 -> +0.06747 @ 48969.5 (1,538 $) realizado +0.00 $ [fill]
+2026-12-09 12:35:44 69b0 ajusta BTC +0.06747 -> +0.1009 @ 48989.5 (1,637 $) realizado +0.00 $ [fill]
