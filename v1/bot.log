@@ -3005,3 +3005,5 @@
 2026-12-09 16:29:54 ca7c ajusta xyz:BRENTOIL +7.118 -> +7.325 @ 89.476 (18 $) realizado +0.00 $ [fill]
 2026-12-09 16:29:58 ca7c ajusta xyz:BRENTOIL +7.325 -> +7.531 @ 89.442 (18 $) realizado +0.00 $ [fill]
 2026-12-09 16:30:00 ca7c ajusta xyz:BRENTOIL +7.531 -> +7.74 @ 89.435 (19 $) realizado +0.00 $ [fill]
+2026-12-09 17:29:20 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-09 17:29:21 escuchando 10 traders
