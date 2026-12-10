@@ -3098,3 +3098,5 @@
 2026-12-10 06:41:14 d469 abre HYPE +0 -> -31.32 @ 62.6461 (1,962 $) realizado +0.00 $ [fill]
 2026-12-10 07:11:36 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-10 07:11:37 escuchando 10 traders
+2026-12-10 08:36:39 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-10 08:36:40 escuchando 10 traders
