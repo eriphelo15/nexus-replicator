@@ -3068,3 +3068,5 @@
 2026-12-10 00:44:40 escuchando 10 traders
 2026-12-10 00:55:46 jade abre xyz:SP500 +0 -> -1.132 @ 7246.48 (8,201 $) realizado +0.00 $ [fill]
 2026-12-10 01:50:43 jade ajusta xyz:SP500 -1.132 -> -1.253 @ 7157.03 (868 $) realizado +0.00 $ [fill]
+2026-12-10 03:35:00 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-10 03:35:01 escuchando 10 traders
