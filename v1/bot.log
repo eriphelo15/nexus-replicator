@@ -3100,3 +3100,4 @@
 2026-12-10 07:11:37 escuchando 10 traders
 2026-12-10 08:36:39 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-10 08:36:40 escuchando 10 traders
+2026-12-10 08:47:39 f838 cierra BTC -0.02024 -> +0 @ 47903.9 (970 $) realizado +44.44 $ [fill]
