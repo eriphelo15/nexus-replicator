@@ -3126,3 +3126,6 @@
 2026-12-10 09:43:21 69b0 cierra BTC +0.02292 -> +0 @ 47861.1 (1,097 $) realizado -50.56 $ [fill]
 2026-12-10 10:12:32 f53c cierra ZRO +8.458 -> +0 @ 0.686935 (6 $) realizado +0.22 $ [fill]
 2026-12-10 10:55:24 f838 cierra BTC +0.01031 -> +0 @ 47842.1 (493 $) realizado +0.28 $ [fill]
+2026-12-10 10:56:52 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-10 10:56:54 escuchando 10 traders
+2026-12-10 11:01:01 escuchando 10 traders
