@@ -3102,3 +3102,6 @@
 2026-12-10 08:36:40 escuchando 10 traders
 2026-12-10 08:47:39 f838 cierra BTC -0.02024 -> +0 @ 47903.9 (970 $) realizado +44.44 $ [fill]
 2026-12-10 08:55:47 f838 ajusta XTEN +2321 -> +1795 @ 0.160518 (84 $) realizado +16.45 $ [fill]
+2026-12-10 09:15:20 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-10 09:15:20 escuchando 10 traders
+2026-12-10 09:24:11 f838 abre BTC +0 -> +0.01031 @ 47814.5 (493 $) realizado +0.00 $ [fill]
