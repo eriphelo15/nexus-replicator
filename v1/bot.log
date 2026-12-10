@@ -3181,3 +3181,18 @@
 2026-12-10 14:37:13 8bae ajusta xyz:GOOGL +0.5205 -> +2.958 @ 281.021 (685 $) realizado +0.00 $ [fill]
 2026-12-10 14:40:32 jade cierra xyz:SP500 -1.253 -> +0 @ 7269.36 (9,109 $) realizado -39.53 $ [fill]
 2026-12-10 14:47:20 jade abre xyz:SP500 +0 -> -0.379 @ 7227.44 (2,739 $) realizado +0.00 $ [fill]
+2026-12-10 14:55:43 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-10 14:55:44 escuchando 10 traders
+2026-12-10 14:57:48 jade ajusta xyz:SP500 -0.379 -> -1.07 @ 7224.65 (4,996 $) realizado +0.00 $ [fill]
+2026-12-10 14:58:57 8bae ajusta xyz:GOOGL +2.958 -> +3.613 @ 281.082 (184 $) realizado +0.00 $ [fill]
+2026-12-10 14:58:57 8bae ajusta xyz:GOOGL +3.613 -> +3.77 @ 281.121 (44 $) realizado +0.00 $ [fill]
+2026-12-10 14:58:57 8bae ajusta xyz:GOOGL +3.77 -> +4.353 @ 281.121 (164 $) realizado +0.00 $ [fill]
+2026-12-10 14:58:58 8bae ajusta xyz:GOOGL +4.353 -> +4.454 @ 281.121 (28 $) realizado +0.00 $ [fill]
+2026-12-10 14:58:58 8bae ajusta xyz:GOOGL +4.454 -> +4.512 @ 281.121 (16 $) realizado +0.00 $ [fill]
+2026-12-10 14:58:59 8bae ajusta xyz:GOOGL +4.512 -> +4.537 @ 281.121 (7 $) realizado +0.00 $ [fill]
+2026-12-10 14:59:00 8bae ajusta xyz:GOOGL +4.537 -> +4.576 @ 281.121 (11 $) realizado +0.00 $ [fill]
+2026-12-10 14:59:00 8bae ajusta xyz:GOOGL +4.576 -> +4.624 @ 281.121 (14 $) realizado +0.00 $ [fill]
+2026-12-10 14:59:01 8bae ajusta xyz:GOOGL +4.624 -> +4.688 @ 281.121 (18 $) realizado +0.00 $ [fill]
+2026-12-10 14:59:02 8bae ajusta xyz:GOOGL +4.688 -> +5.836 @ 281.121 (323 $) realizado +0.00 $ [fill]
+2026-12-10 14:59:10 8bae ajusta xyz:AAPL -2.374 -> -3.324 @ 349.994 (333 $) realizado +0.00 $ [fill]
+2026-12-10 14:59:10 8bae ajusta xyz:AAPL -3.324 -> -4.667 @ 349.904 (470 $) realizado +0.00 $ [fill]
