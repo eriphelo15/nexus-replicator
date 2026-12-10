@@ -3096,3 +3096,5 @@
 2026-12-10 05:59:17 03ef cierra BTC -0.001119 -> +0 @ 48662.5 (54 $) realizado +1.46 $ [fill]
 2026-12-10 06:22:35 escuchando 10 traders
 2026-12-10 06:41:14 d469 abre HYPE +0 -> -31.32 @ 62.6461 (1,962 $) realizado +0.00 $ [fill]
+2026-12-10 07:11:36 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-10 07:11:37 escuchando 10 traders
