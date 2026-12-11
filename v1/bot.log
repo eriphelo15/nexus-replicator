@@ -3278,3 +3278,5 @@
 2026-12-11 05:53:13 8bae ajusta xyz:AMD -0.01904 -> -0.005396 @ 402.303 (5 $) realizado +0.36 $ [fill]
 2026-12-11 05:54:54 8bae cierra xyz:NVDA +0.009712 -> +0 @ 124.453 (1 $) realizado -0.06 $ [fill]
 2026-12-11 05:54:56 8bae cierra xyz:AMD -0.005396 -> +0 @ 402.202 (2 $) realizado +0.14 $ [fill]
+2026-12-11 07:56:55 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-11 07:56:55 escuchando 10 traders
