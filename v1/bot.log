@@ -3326,3 +3326,8 @@
 2026-12-11 10:59:33 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-11 10:59:34 escuchando 10 traders
 2026-12-11 11:04:36 escuchando 10 traders
+2026-12-11 11:33:06 f53c ajusta xyz:NET -0.4786 -> -0.501 @ 341.737 (8 $) realizado +0.00 $ [fill]
+2026-12-11 11:34:26 f53c ajusta xyz:NET -0.501 -> -0.5567 @ 341.737 (19 $) realizado +0.00 $ [fill]
+2026-12-11 11:34:28 f53c ajusta xyz:NET -0.5567 -> -0.6366 @ 341.737 (27 $) realizado +0.00 $ [fill]
+2026-12-11 11:35:37 f53c ajusta xyz:NET -0.6366 -> -0.7252 @ 341.737 (30 $) realizado +0.00 $ [fill]
+2026-12-11 11:35:38 f53c ajusta xyz:NET -0.7252 -> -0.7484 @ 341.737 (8 $) realizado +0.00 $ [fill]
