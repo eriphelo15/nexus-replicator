@@ -3313,3 +3313,7 @@
 2026-12-11 08:33:25 f53c ajusta xyz:RKLB +1.091 -> +0.9562 @ 55.1841 (7 $) realizado +0.40 $ [fill]
 2026-12-11 08:33:25 f53c ajusta xyz:RKLB +0.9562 -> +0.08387 @ 55.1841 (48 $) realizado +2.60 $ [fill]
 2026-12-11 08:33:25 f53c cierra xyz:RKLB +0.08387 -> +0 @ 55.1841 (5 $) realizado +0.25 $ [fill]
+2026-12-11 10:18:29 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-11 10:18:30 escuchando 10 traders
+2026-12-11 10:23:30 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-11 10:23:32 escuchando 10 traders
