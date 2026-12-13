@@ -3391,3 +3391,4 @@
 2026-12-13 14:59:34 jade abre SOL +0 -> -84.59 @ 57.5631 (4,869 $) realizado +0.00 $ [fill]
 2026-12-13 16:27:42 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-13 16:27:43 escuchando 10 traders
+2026-12-13 16:38:51 jade ajusta SOL -84.59 -> -125.6 @ 57.2097 (2,345 $) realizado +0.00 $ [fill]
