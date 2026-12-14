@@ -3458,3 +3458,5 @@
 2026-12-14 15:53:31 8bae ajusta para:IREN +16.21 -> +13.03 @ 11.7902 (37 $) realizado -2.31 $ [fill]
 2026-12-14 15:53:34 8bae cierra para:IREN +13.03 -> +0 @ 11.756 (153 $) realizado -9.93 $ [fill]
 2026-12-14 16:50:46 jade abre xyz:XYZ100 +0 -> -0.01986 @ 26195.9 (520 $) realizado +0.00 $ [fill]
+2026-12-14 18:38:45 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-14 18:38:46 escuchando 10 traders
