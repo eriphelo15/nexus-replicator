@@ -3409,3 +3409,5 @@
 2026-12-14 10:05:25 escuchando 10 traders
 2026-12-14 12:58:21 modo simulado · capital 10000 $ · 10 traders · tamaño x3
 2026-12-14 12:58:22 escuchando 10 traders
+2026-12-14 14:13:21 8bae cierra xyz:AAPL -4.667 -> +0 @ 340.109 (1,587 $) realizado +46.11 $ [fill]
+2026-12-14 14:13:23 8bae cierra xyz:GOOGL +5.836 -> +0 @ 269.565 (1,573 $) realizado -67.12 $ [fill]
