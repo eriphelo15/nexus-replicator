@@ -3411,3 +3411,10 @@
 2026-12-14 12:58:22 escuchando 10 traders
 2026-12-14 14:13:21 8bae cierra xyz:AAPL -4.667 -> +0 @ 340.109 (1,587 $) realizado +46.11 $ [fill]
 2026-12-14 14:13:23 8bae cierra xyz:GOOGL +5.836 -> +0 @ 269.565 (1,573 $) realizado -67.12 $ [fill]
+2026-12-14 14:36:34 8bae abre BSV +0 -> +59.08 @ 12.7063 (751 $) realizado +0.00 $ [fill]
+2026-12-14 14:36:43 f53c ajusta xyz:TSLA -0.495 -> -0.7024 @ 369.445 (77 $) realizado +0.00 $ [fill]
+2026-12-14 14:37:56 8bae abre para:IREN +0 -> +0.6052 @ 12.5188 (8 $) realizado +0.00 $ [fill]
+2026-12-14 14:37:59 8bae ajusta para:IREN +0.6052 -> +1.337 @ 12.5188 (9 $) realizado +0.00 $ [fill]
+2026-12-14 14:38:03 8bae ajusta para:IREN +1.337 -> +1.981 @ 12.5188 (8 $) realizado +0.00 $ [fill]
+2026-12-14 14:38:04 8bae ajusta para:IREN +1.981 -> +2.799 @ 12.5188 (10 $) realizado +0.00 $ [fill]
+2026-12-14 14:38:04 8bae ajusta para:IREN +2.799 -> +3.217 @ 12.5188 (5 $) realizado +0.00 $ [fill]
