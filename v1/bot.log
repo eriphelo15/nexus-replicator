@@ -3585,3 +3585,6 @@
 2026-12-15 05:33:34 ca7c ajusta xyz:COPPER +133.8 -> +137.4 @ 5.29914 (19 $) realizado +0.00 $ [fill]
 2026-12-15 05:33:39 ca7c ajusta xyz:COPPER +137.4 -> +141.1 @ 5.29904 (20 $) realizado +0.00 $ [fill]
 2026-12-15 05:34:37 03ef ajusta BTC +0.002594 -> +0.002774 @ 44446.2 (8 $) realizado +0.00 $ [fill]
+2026-12-15 05:59:33 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-15 05:59:33 escuchando 10 traders
+2026-12-15 06:00:51 03ef ajusta BTC +0.002774 -> +0.002973 @ 44325.2 (9 $) realizado +0.00 $ [fill]
