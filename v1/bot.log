@@ -3481,3 +3481,6 @@
 2026-12-14 22:47:15 03ef ajusta BTC +0.001026 -> +0.001231 @ 45355.7 (9 $) realizado +0.00 $ [fill]
 2026-12-14 22:47:57 03ef ajusta BTC +0.001231 -> +0.001436 @ 45234.6 (9 $) realizado +0.00 $ [fill]
 2026-12-14 22:48:04 03ef ajusta BTC +0.001436 -> +0.001641 @ 45113.5 (9 $) realizado +0.00 $ [fill]
+2026-12-15 00:19:10 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-15 00:19:10 escuchando 10 traders
+2026-12-15 00:19:59 jade ajusta SOL -125.6 -> -150.8 @ 55.6836 (1,403 $) realizado +0.00 $ [fill]
