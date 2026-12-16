@@ -3752,3 +3752,5 @@
 2026-12-16 21:42:19 modo simulado · capital 10000 $ · 10 traders · tamaño x3
 2026-12-16 21:42:20 escuchando 10 traders
 2026-12-16 23:11:32 jade abre BTC +0 -> -0.2617 @ 43958.6 (11,505 $) realizado +0.00 $ [fill]
+2026-12-16 23:44:36 92ec ajusta ZEC +0.553 -> +0.2779 @ 650.854 (179 $) realizado -9.81 $ [fill]
+2026-12-16 23:46:03 92ec cierra ZEC +0.2779 -> +0 @ 652.675 (181 $) realizado -9.41 $ [fill]
