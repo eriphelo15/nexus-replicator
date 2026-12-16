@@ -3739,3 +3739,5 @@
 2026-12-16 15:26:34 03ef ajusta BTC +0.000718 -> +0.0008718 @ 42955.5 (7 $) realizado +0.00 $ [fill]
 2026-12-16 15:36:56 03ef ajusta BTC +0.0008718 -> +0.001026 @ 42849.4 (7 $) realizado +0.00 $ [fill]
 2026-12-16 15:41:08 03ef ajusta BTC +0.001026 -> +0.001179 @ 42743.4 (7 $) realizado +0.00 $ [fill]
+2026-12-16 15:47:15 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-16 15:47:16 escuchando 10 traders
