@@ -3721,3 +3721,5 @@
 2026-12-16 09:18:37 03ef ajusta BTC +0.0001525 -> +0.0003049 @ 43415.7 (7 $) realizado +0.00 $ [fill]
 2026-12-16 10:21:32 modo simulado · capital 10000 $ · 10 traders · tamaño x3
 2026-12-16 10:21:32 escuchando 10 traders
+2026-12-16 11:54:59 f838 cierra VVV -13.32 -> +0 @ 25.1764 (335 $) realizado -28.47 $ [fill]
+2026-12-16 11:55:05 f838 abre VVV +0 -> -12.08 @ 25.1249 (304 $) realizado +0.00 $ [fill]
