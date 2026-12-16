@@ -3745,3 +3745,6 @@
 2026-12-16 16:01:57 escuchando 10 traders
 2026-12-16 16:30:32 03ef ajusta BTC +0.001179 -> +0.001334 @ 42637.3 (7 $) realizado +0.00 $ [fill]
 2026-12-16 18:18:12 03ef ajusta BTC +0.001334 -> +0.001481 @ 42531.3 (6 $) realizado +0.00 $ [fill]
+2026-12-16 18:45:54 jade cierra xyz:XYZ100 -0.01921 -> +0 @ 26185.9 (503 $) realizado +0.19 $ [fill]
+2026-12-16 18:47:43 jade cierra SOL -150.8 -> +0 @ 53.7491 (8,104 $) realizado +513.24 $ [fill]
+2026-12-16 18:49:51 03ef cierra BTC +0.001481 -> +0 @ 43267.4 (64 $) realizado +0.41 $ [fill]
