@@ -3666,3 +3666,20 @@
 2026-12-15 23:00:42 modo simulado · capital 10000 $ · 10 traders · tamaño x3
 2026-12-15 23:00:43 escuchando 10 traders
 2026-12-16 02:02:41 escuchando 10 traders
+2026-12-16 04:03:43 ca7c ajusta INJ +63.3 -> +58.17 @ 4.7934 (25 $) realizado -0.12 $ [fill]
+2026-12-16 04:03:46 ca7c ajusta INJ +58.17 -> +54.52 @ 4.7911 (17 $) realizado -0.09 $ [fill]
+2026-12-16 04:03:48 ca7c ajusta INJ +54.52 -> +50.88 @ 4.79011 (17 $) realizado -0.09 $ [fill]
+2026-12-16 04:03:51 ca7c ajusta INJ +50.88 -> +47.25 @ 4.79005 (17 $) realizado -0.09 $ [fill]
+2026-12-16 04:03:53 ca7c ajusta INJ +47.25 -> +43.61 @ 4.7891 (17 $) realizado -0.10 $ [fill]
+2026-12-16 04:03:56 ca7c ajusta INJ +43.61 -> +39.98 @ 4.7911 (17 $) realizado -0.09 $ [fill]
+2026-12-16 04:03:58 ca7c ajusta INJ +39.98 -> +36.34 @ 4.78999 (17 $) realizado -0.09 $ [fill]
+2026-12-16 04:04:01 ca7c ajusta INJ +36.34 -> +32.71 @ 4.79086 (17 $) realizado -0.09 $ [fill]
+2026-12-16 04:04:03 ca7c ajusta INJ +32.71 -> +29.07 @ 4.78871 (17 $) realizado -0.10 $ [fill]
+2026-12-16 04:04:06 ca7c ajusta INJ +29.07 -> +25.44 @ 4.78987 (17 $) realizado -0.10 $ [fill]
+2026-12-16 04:04:09 ca7c ajusta INJ +25.44 -> +21.81 @ 4.7933 (17 $) realizado -0.08 $ [fill]
+2026-12-16 04:04:12 ca7c ajusta INJ +21.81 -> +18.17 @ 4.7937 (17 $) realizado -0.08 $ [fill]
+2026-12-16 04:04:14 ca7c ajusta INJ +18.17 -> +14.54 @ 4.7925 (17 $) realizado -0.09 $ [fill]
+2026-12-16 04:04:18 ca7c ajusta INJ +14.54 -> +10.9 @ 4.7927 (17 $) realizado -0.09 $ [fill]
+2026-12-16 04:04:21 ca7c ajusta INJ +10.9 -> +7.269 @ 4.79276 (17 $) realizado -0.08 $ [fill]
+2026-12-16 04:04:23 ca7c ajusta INJ +7.269 -> +3.634 @ 4.78921 (17 $) realizado -0.10 $ [fill]
+2026-12-16 04:04:27 ca7c cierra INJ +3.634 -> +0 @ 4.78794 (17 $) realizado -0.10 $ [fill]
