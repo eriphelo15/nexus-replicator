@@ -5,7 +5,11 @@ Uso: python bot.py config.json <carpeta_datos>
   moneda a: su posición x (capital de su porción / capital del trader) x multiplicador. Cada trader tiene una porción del capital
   (peso) que gana o pierde por separado. Apalancamiento máximo por porción: apalancamiento_max x su capital.
 - Las posiciones que el trader ya tenía al arrancar el bot no se copian (se espera a que las cierre).
-- Precio simulado: el del fill del trader con deslizamiento + comisión de taker.
+- Precio simulado: el del fill del trader con deslizamiento + comisión de taker. Si él fue maker (orden límite) o el
+  aviso llegó con más de 5 s de retraso, el peor entre su precio y el lado contrario del libro en ese momento.
+- Nunca opera en sentido contrario al fill del trader (con el tope de apalancamiento activo podía comprar mientras él vendía).
+- Guarda la hora del último fill procesado de cada trader: tras un reinicio o una reconexión, los fills que llegaron
+  mientras no escuchaba se recuperan (solo el último de cada moneda, porque el tamaño se calcula sobre su posición).
 - Cada 5 min comprueba que el trader sigue teniendo lo que copiamos (por si se perdió un fill); cada minuto
   valora con precios medios. Avisos por ntfy si existe NTFY_TOPIC.
 """
@@ -26,10 +30,10 @@ class Bot:
         self.s = s; self.precios = {}; self.capital_suyo = {}; self.vistos = set()
         if os.path.exists(EST):
             e = json.load(open(EST)); self.porc = e["porciones"]; self.ignorar = e["ignorar"]; self.dia = e.get("dia")
-            self.retirados = e.get("retirados", {})
+            self.retirados = e.get("retirados", {}); self.ultimo = e.get("ultimo", {})
         else:
             self.porc = {t: {"caja": CFG["capital_usd"] * v["peso"], "pos": {}} for t, v in T.items()}
-            self.ignorar = None; self.dia = None; self.retirados = {}
+            self.ignorar = None; self.dia = None; self.retirados = {}; self.ultimo = {}
         for t, v in T.items():
             self.porc.setdefault(t, {"caja": CFG["capital_usd"] * v["peso"], "pos": {}})
 
@@ -41,13 +45,22 @@ class Bot:
             except Exception: pass
             await asyncio.sleep(1 + 2 * i)
 
+    async def libro(self, c):
+        """Mejor compra y mejor venta ahora (una sola consulta rápida: no debe frenar la escucha), o None."""
+        try:
+            async with self.s.post(INFO, json={"type": "l2Book", "coin": c}, timeout=5) as r:
+                if r.status == 200:
+                    niveles = (await r.json())["levels"]
+                    return float(niveles[0][0]["px"]), float(niveles[1][0]["px"])
+        except Exception: pass
+
     async def aviso(self, titulo, texto):
         if not NTFY: return
         try: await self.s.post("https://ntfy.sh/", json={"topic": NTFY, "title": titulo, "message": texto, "tags": ["chart_with_upwards_trend"]}, timeout=10)
         except Exception: pass
 
     def guardar(self):
-        json.dump({"porciones": self.porc, "ignorar": self.ignorar, "dia": self.dia, "retirados": self.retirados}, open(EST + ".tmp", "w"), indent=1)
+        json.dump({"porciones": self.porc, "ignorar": self.ignorar, "dia": self.dia, "retirados": self.retirados, "ultimo": self.ultimo}, open(EST + ".tmp", "w"), indent=1)
         os.replace(EST + ".tmp", EST)
 
     def capital(self, t, px=None):
@@ -78,12 +91,12 @@ class Bot:
             r = await self.info({"type": "allMids", **({"dex": d} if d else {})}) or {}
             self.precios.update({k: float(v) for k, v in r.items()})
 
-    def operar(self, t, c, objetivo, px, motivo, retraso=None):
+    def operar(self, t, c, objetivo, px, motivo, retraso=None, px_ejec=None):
         p = self.porc[t]; q, ent = p["pos"].get(c, [0.0, 0.0])
         if abs(objetivo - q) * px < CFG["min_operacion_usd"] and objetivo != 0: return
         if objetivo == 0 and q == 0: return
         lado = 1 if objetivo > q else -1
-        pe = px * (1 + lado * CFG["desliz"]["hip3" if ":" in c else "normal"])
+        pe = (px_ejec or px) * (1 + lado * CFG["desliz"]["hip3" if ":" in c else "normal"])
         nocional = abs(objetivo - q) * pe; p["caja"] -= nocional * CFG["comision"]; realizado = 0.0
         if q and (objetivo * q <= 0 or abs(objetivo) < abs(q)):
             cerrar = q if objetivo * q <= 0 else q - objetivo
@@ -105,15 +118,29 @@ class Bot:
             asyncio.create_task(self.aviso(f"Perps {T[t]['nombre']} {accion} {c}", f"{'LARGO' if objetivo > 0 else 'CORTO' if objetivo < 0 else ''} "
                                            f"{nocional:,.0f} $ @ {pe:.6g} · realizado {realizado:+.2f} $ · porción {self.capital(t):,.0f} $"))
 
-    def al_fill(self, t, f):
+    def marcar(self, t, f):
+        """Anota el fill como visto y como el último procesado de ese trader."""
+        self.vistos.add(f["tid"]); u = self.ultimo.get(t)
+        if u is None or f["time"] > u[0]: self.ultimo[t] = [f["time"], [f["tid"]]]
+        elif f["time"] == u[0] and f["tid"] not in u[1]: u[1].append(f["tid"])
+
+    def perdido(self, t, f):
+        """Fill del snapshot que llegó después del último procesado (mientras el bot no escuchaba)."""
+        u = self.ultimo.get(t)
+        if u is None or f["tid"] in self.vistos: return False
+        return f["time"] > u[0] or (f["time"] == u[0] and f["tid"] not in u[1])
+
+    async def al_fill(self, t, f, motivo="fill", su_lado=None):
+        """su_lado: sentido de su cambio de posición (por defecto el de este fill; en los recuperados, el neto del hueco)."""
         c = f["coin"]
-        if c.startswith("@") or "/" in c or f["tid"] in self.vistos: return
-        self.vistos.add(f["tid"])
+        if f["tid"] in self.vistos: return
+        self.marcar(t, f)
+        if c.startswith("@") or "/" in c: return               # spot: no se copia
         suya = float(f["startPosition"]) + float(f["sz"]) * (1 if f["side"] == "B" else -1)
         ign = self.ignorar.setdefault(t, [])
         if c in ign:
-            if abs(suya) < 1e-12: ign.remove(c); self.guardar()
-            return
+            if abs(suya) < 1e-12: ign.remove(c)
+            self.guardar(); return
         px = float(f["px"]); self.precios[c] = px          # precio fresco: los medios se refrescan cada 60 s
         cap = self.capital(t); k = cap / self.capital_suyo.get(t, 1e18)
         objetivo = suya * k * CFG.get("multiplicador", 1)
@@ -121,7 +148,22 @@ class Bot:
         otras = sum(abs(q) * self.precios.get(cc, e) for cc, (q, e) in self.porc[t]["pos"].items() if cc != c)
         libre = max(CFG["apalancamiento_max"] * cap - otras, 0)
         if abs(objetivo) * px > libre: objetivo = (libre / px) * (1 if objetivo > 0 else -1)
-        self.operar(t, c, objetivo, px, "fill", round(time.time() - f["time"] / 1000, 1))
+        # nunca en sentido contrario a su fill: si él vende, nosotros no compramos (y al revés)
+        q = self.porc[t]["pos"].get(c, [0.0, 0.0])[0]
+        if su_lado is None: su_lado = 1 if f["side"] == "B" else -1
+        if (objetivo - q) * su_lado < 0:
+            if abs(objetivo - q) * px >= CFG["min_operacion_usd"]:
+                log(f"{T[t]['nombre']} {c}: no se opera en contra de su fill ({q:+.4g} -> {objetivo:+.4g} evitado)")
+            objetivo = q
+        retraso = round(time.time() - f["time"] / 1000, 1)
+        if (objetivo == q) or (abs(objetivo - q) * px < CFG["min_operacion_usd"] and objetivo != 0):
+            self.guardar(); return
+        px_ejec = None
+        if not f.get("crossed", True) or retraso > 5:        # él fue maker, o lo vemos tarde: precio del libro ahora
+            b = await self.libro(c); lado = 1 if objetivo > q else -1
+            if b: px_ejec = max(px, b[1]) if lado > 0 else min(px, b[0]); motivo += " libro"
+            else: motivo += " sin libro"
+        self.operar(t, c, objetivo, px, motivo, retraso, px_ejec)
 
     async def escuchar(self):
         espera = 1
@@ -140,9 +182,21 @@ class Bot:
                             if d.get("channel") != "userFills": continue
                             data = d["data"]; t = data.get("user", "").lower()
                             if t not in T: continue
-                            for f in sorted(data.get("fills", []), key=lambda f: (f["time"], f["tid"])):
-                                if data.get("isSnapshot"): self.vistos.add(f["tid"]); continue
-                                self.al_fill(t, f)
+                            fills = sorted(data.get("fills", []), key=lambda f: (f["time"], f["tid"]))
+                            if data.get("isSnapshot"):
+                                # fills que llegaron mientras no escuchaba: solo el último de cada moneda cuenta
+                                perdidos = [f for f in fills if self.perdido(t, f)]
+                                ultimos = {f["coin"]: f for f in perdidos}
+                                for f in fills:
+                                    if f not in ultimos.values(): self.marcar(t, f)
+                                if perdidos: log(f"{T[t]['nombre']}: {len(perdidos)} fills mientras no escuchaba; se copian {len(ultimos)}")
+                                primeros = {}
+                                for f in perdidos: primeros.setdefault(f["coin"], f)
+                                for c, f in ultimos.items():
+                                    neto = float(f["startPosition"]) + float(f["sz"]) * (1 if f["side"] == "B" else -1) - float(primeros[c]["startPosition"])
+                                    await self.al_fill(t, f, "fill recuperado", (neto > 0) - (neto < 0))
+                                self.guardar(); continue
+                            for f in fills: await self.al_fill(t, f)
                     finally: pt.cancel()
             except Exception as e:
                 log(f"conexión perdida ({type(e).__name__}); reconecto en {espera} s")

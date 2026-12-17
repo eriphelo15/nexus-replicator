@@ -8,3 +8,11 @@ Corre en GitHub Actions (`.github/workflows/perps-sim.yml`) hasta el 8-ene-2027 
 - `estado.json`: posiciones abiertas por trader.
 Avisos al móvil por ntfy (mismo tema que el otro bot) al abrir/cerrar posiciones y un resumen diario.
 Las posiciones que cada trader ya tenía al arrancar no se copian. No incluye funding.
+
+Correcciones del 17-dic (revisión de la sesión FOMO):
+- Nunca opera en sentido contrario al fill del trader. Con el tope de 9x activo, cuando él reducía el bot podía comprar.
+- Si el trader fue maker (orden límite) o el aviso llega con más de 5 s de retraso, el precio es el peor entre el suyo y el
+  lado contrario del libro en ese momento (antes, siempre su precio + 0.05%). En `operaciones.csv`, `motivo` lo indica:
+  `fill libro`, o `fill sin libro` si la consulta del libro falló y se usó su precio.
+- `estado.json` guarda el último fill procesado de cada trader; tras un reinicio o una reconexión se recuperan los fills
+  perdidos (solo el último de cada moneda) con `motivo` = `fill recuperado`.
