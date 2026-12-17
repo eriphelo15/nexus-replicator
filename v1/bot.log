@@ -3765,3 +3765,5 @@
 2026-12-17 03:40:30 jade cierra BTC -0.1842 -> +0 @ 45106.3 (8,309 $) realizado -41.95 $ [fill]
 2026-12-17 06:13:32 escuchando 10 traders
 2026-12-17 06:29:55 f838 abre xyz:ANT +0 -> -1.424 @ 134.328 (191 $) realizado +0.00 $ [fill]
+2026-12-17 07:29:31 f838 cierra xyz:ANT -1.424 -> +0 @ 134.896 (192 $) realizado -0.81 $ [fill]
+2026-12-17 07:30:05 f838 cierra ZEC +0.7573 -> +0 @ 661.621 (501 $) realizado -6.77 $ [fill]
