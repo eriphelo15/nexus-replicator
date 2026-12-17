@@ -3769,3 +3769,5 @@
 2026-12-17 07:30:05 f838 cierra ZEC +0.7573 -> +0 @ 661.621 (501 $) realizado -6.77 $ [fill]
 2026-12-17 09:03:11 modo simulado · capital 10000 $ · 10 traders · tamaño x3
 2026-12-17 09:03:11 escuchando 10 traders
+2026-12-17 09:41:56 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-17 09:41:57 escuchando 10 traders
