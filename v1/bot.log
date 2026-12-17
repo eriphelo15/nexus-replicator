@@ -3776,3 +3776,5 @@
 2026-12-17 10:40:16 f838 ajusta VVV -12.34 -> -16.02 @ 26.6259 (98 $) realizado +0.00 $ [fill]
 2026-12-17 11:50:40 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-17 11:50:42 escuchando 10 traders
+2026-12-17 12:16:43 f838 abre xyz:ANT +0 -> -1.418 @ 135.376 (192 $) realizado +0.00 $ [fill]
+2026-12-17 12:20:07 f53c abre xyz:NVDA +0 -> +0.8021 @ 129.403 (104 $) realizado +0.00 $ [fill]
