@@ -3829,3 +3829,17 @@
 2026-12-18 19:41:57 f838 ajusta XTEN +2871 -> +2932 @ 0.170874 (10 $) realizado +0.00 $ [fill]
 2026-12-18 20:34:04 92ec abre xyz:ANT +0 -> -2.27 @ 148.247 (337 $) realizado +0.00 $ [fill libro]
 2026-12-18 20:34:05 92ec ajusta xyz:ANT -2.27 -> -2.445 @ 148.267 (26 $) realizado +0.00 $ [fill libro]
+2026-12-18 21:45:38 f53c io:ANTH: no se opera en contra de su fill (-0.5299 -> -0.3933 evitado)
+2026-12-18 21:45:39 f53c io:ANTH: no se opera en contra de su fill (-0.5299 -> -0.3936 evitado)
+2026-12-18 21:45:39 f53c io:ANTH: no se opera en contra de su fill (-0.5299 -> -0.3941 evitado)
+2026-12-18 21:45:39 f53c io:ANTH: no se opera en contra de su fill (-0.5299 -> -0.3947 evitado)
+2026-12-18 21:45:39 f53c io:ANTH: no se opera en contra de su fill (-0.5299 -> -0.3953 evitado)
+2026-12-18 21:45:40 f53c io:ANTH: no se opera en contra de su fill (-0.5299 -> -0.3958 evitado)
+2026-12-18 21:45:40 f53c io:ANTH: no se opera en contra de su fill (-0.5299 -> -0.396 evitado)
+2026-12-18 21:45:40 f53c io:ANTH: no se opera en contra de su fill (-0.5299 -> -0.3965 evitado)
+2026-12-18 21:45:40 f53c io:ANTH: no se opera en contra de su fill (-0.5299 -> -0.3966 evitado)
+2026-12-18 21:45:40 f53c io:ANTH: no se opera en contra de su fill (-0.5299 -> -0.3977 evitado)
+2026-12-18 21:45:41 f53c io:ANTH: no se opera en contra de su fill (-0.5299 -> -0.3979 evitado)
+2026-12-18 21:45:42 f53c io:ANTH: no se opera en contra de su fill (-0.5299 -> -0.398 evitado)
+2026-12-18 21:45:46 f53c io:ANTH: no se opera en contra de su fill (-0.5299 -> -0.4041 evitado)
+2026-12-18 21:45:46 f53c io:ANTH: no se opera en contra de su fill (-0.5299 -> -0.4088 evitado)
