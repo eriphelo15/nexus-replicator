@@ -3812,3 +3812,6 @@
 2026-12-18 11:24:34 f838 ajusta BTC +0.02473 -> +0.02945 @ 44572.3 (211 $) realizado +0.00 $ [fill]
 2026-12-18 11:46:38 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-18 11:46:39 escuchando 10 traders
+2026-12-18 13:25:28 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-18 13:25:28 escuchando 10 traders
+2026-12-18 13:29:14 f838 ajusta BTC +0.02945 -> +0.03411 @ 44000 (205 $) realizado +0.00 $ [fill]
