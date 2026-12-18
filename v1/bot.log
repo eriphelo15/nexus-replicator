@@ -3821,3 +3821,5 @@
 2026-12-18 16:34:46 jade abre BTC +0 -> -0.1334 @ 45471.3 (6,064 $) realizado +0.00 $ [fill]
 2026-12-18 16:56:11 jade BTC: no se opera en contra de su fill (-0.1334 -> -0.1309 evitado)
 2026-12-18 18:33:09 f838 ajusta XTEN +2770 -> +2558 @ 0.183315 (39 $) realizado +9.74 $ [fill]
+2026-12-18 19:05:56 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-18 19:05:56 escuchando 10 traders
