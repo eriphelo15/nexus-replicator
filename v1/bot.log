@@ -3804,3 +3804,7 @@
 2026-12-18 08:02:23 f838 ajusta XTEN +2549 -> +2770 @ 0.153048 (34 $) realizado +0.00 $ [fill]
 2026-12-18 10:13:04 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-18 10:13:05 escuchando 10 traders
+2026-12-18 10:17:36 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-18 10:17:37 escuchando 10 traders
+2026-12-18 10:23:25 escuchando 10 traders
+2026-12-18 10:24:36 escuchando 10 traders
