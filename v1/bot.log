@@ -3871,3 +3871,9 @@
 2026-12-19 09:34:31 conexión perdida (InvalidStatus); reconecto en 30 s
 2026-12-19 09:35:02 escuchando 10 traders
 2026-12-19 10:18:32 69b0 abre BTC +0 -> -0.01415 @ 46980.5 (665 $) realizado +0.00 $ [fill libro]
+2026-12-19 10:41:06 69b0 ajusta BTC -0.01415 -> -0.01611 @ 47020.5 (92 $) realizado +0.00 $ [fill libro]
+2026-12-19 10:41:07 69b0 ajusta BTC -0.01611 -> -0.01625 @ 47020.5 (6 $) realizado +0.00 $ [fill libro]
+2026-12-19 10:41:07 69b0 ajusta BTC -0.01625 -> -0.01708 @ 47020.5 (39 $) realizado +0.00 $ [fill libro]
+2026-12-19 10:41:08 69b0 ajusta BTC -0.01708 -> -0.01959 @ 47020.5 (118 $) realizado +0.00 $ [fill libro]
+2026-12-19 10:41:08 69b0 ajusta BTC -0.01959 -> -0.02406 @ 47020.5 (210 $) realizado +0.00 $ [fill libro]
+2026-12-19 10:41:10 69b0 ajusta BTC -0.02406 -> -0.0424 @ 47021.5 (863 $) realizado +0.00 $ [fill libro]
