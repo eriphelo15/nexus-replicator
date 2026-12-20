@@ -3911,3 +3911,6 @@
 2026-12-20 10:49:11 modo simulado · capital 10000 $ · 10 traders · tamaño x3
 2026-12-20 10:49:12 escuchando 10 traders
 2026-12-20 13:29:38 jade cierra ZEC -8.223 -> +0 @ 683.367 (5,619 $) realizado +25.15 $ [fill]
+2026-12-20 13:51:22 escuchando 10 traders
+2026-12-20 13:59:21 f838 cierra BTC +0.03984 -> +0 @ 47074.5 (1,875 $) realizado +60.25 $ [fill]
+2026-12-20 13:59:28 f838 ajusta VVV -27.22 -> -13.06 @ 31.638 (448 $) realizado -76.09 $ [fill]
