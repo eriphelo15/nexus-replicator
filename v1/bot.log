@@ -3901,3 +3901,5 @@
 2026-12-20 07:29:50 f838 ajusta xyz:ANT -1.418 -> -2.789 @ 152.266 (209 $) realizado +0.00 $ [fill]
 2026-12-20 07:52:13 f838 ajusta BTC +0.03411 -> +0.03984 @ 46581.3 (267 $) realizado +0.00 $ [fill]
 2026-12-20 08:06:54 escuchando 10 traders
+2026-12-20 09:09:56 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-20 09:09:57 escuchando 10 traders
