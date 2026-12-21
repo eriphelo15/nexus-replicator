@@ -3949,3 +3949,4 @@
 2026-12-21 13:23:16 69b0 abre xyz:ANT +0 -> -0.04333 @ 151.862 (7 $) realizado +0.00 $ [fill libro]
 2026-12-21 13:23:17 69b0 ajusta xyz:ANT -0.04333 -> -5.562 @ 151.862 (838 $) realizado +0.00 $ [fill libro]
 2026-12-21 13:23:17 69b0 ajusta xyz:ANT -5.562 -> -6.438 @ 151.862 (133 $) realizado +0.00 $ [fill libro]
+2026-12-21 14:30:11 92ec cierra xyz:ANT -2.445 -> +0 @ 148.452 (363 $) realizado -0.50 $ [fill]
