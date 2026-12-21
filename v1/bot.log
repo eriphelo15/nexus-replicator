@@ -3937,3 +3937,9 @@
 2026-12-21 07:35:19 f838 ajusta BTC +0.01934 -> +0.02231 @ 46066 (137 $) realizado +0.00 $ [fill]
 2026-12-21 07:35:25 f838 ajusta BTC +0.02231 -> +0.02425 @ 46066 (89 $) realizado +0.00 $ [fill]
 2026-12-21 08:16:49 f838 cierra VVV -26.12 -> +0 @ 30.5175 (797 $) realizado -42.01 $ [fill]
+2026-12-21 09:31:06 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-21 09:31:06 escuchando 10 traders
+2026-12-21 09:31:07 69b0: 1 fills mientras no escuchaba; se copian 1
+2026-12-21 09:31:07 69b0 cierra xyz:NVDA +4.775 -> +0 @ 145.062 (693 $) realizado +58.56 $ [fill recuperado libro]
+2026-12-21 09:35:29 69b0 ajusta BTC -0.01939 -> -0.01677 @ 45413.7 (119 $) realizado +4.26 $ [fill libro]
+2026-12-21 09:35:32 69b0 cierra BTC -0.01677 -> +0 @ 45413.7 (761 $) realizado +27.23 $ [fill libro]
