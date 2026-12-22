@@ -3975,3 +3975,5 @@
 2026-12-22 12:14:59 escuchando 10 traders
 2026-12-22 12:51:00 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-22 12:51:01 escuchando 10 traders
+2026-12-22 13:53:23 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-22 13:53:23 escuchando 10 traders
