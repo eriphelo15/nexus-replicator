@@ -3964,3 +3964,7 @@
 2026-12-22 02:32:28 modo simulado · capital 10000 $ · 10 traders · tamaño x3
 2026-12-22 02:32:29 escuchando 10 traders
 2026-12-22 05:31:33 escuchando 10 traders
+2026-12-22 06:16:38 f838 ajusta xyz:ANT -1.374 -> -1.516 @ 145.961 (21 $) realizado +0.00 $ [fill]
+2026-12-22 06:16:55 f838 ajusta xyz:ANT -1.516 -> -1.743 @ 145.921 (33 $) realizado +0.00 $ [fill]
+2026-12-22 06:17:49 f838 ajusta xyz:ANT -1.743 -> -1.8 @ 145.951 (8 $) realizado +0.00 $ [fill libro]
+2026-12-22 06:17:49 f838 ajusta xyz:ANT -1.8 -> -2 @ 145.951 (29 $) realizado +0.00 $ [fill libro]
