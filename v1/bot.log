@@ -4077,3 +4077,5 @@
 2026-12-23 06:55:06 modo simulado · capital 10000 $ · 10 traders · tamaño x3
 2026-12-23 06:55:07 escuchando 10 traders
 2026-12-23 07:21:31 92ec cierra NEAR +186.1 -> +0 @ 2.15184 (400 $) realizado -1.59 $ [fill]
+2026-12-23 08:12:09 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-23 08:12:10 escuchando 10 traders
