@@ -4152,3 +4152,6 @@
 2026-12-24 15:00:05 f838 ajusta BTC +0.04164 -> +0.03223 @ 49045.5 (462 $) realizado +23.26 $ [fill]
 2026-12-24 15:46:07 f53c ajusta xyz:NET -0.7484 -> -0.553 @ 400.67 (78 $) realizado -9.84 $ [fill libro]
 2026-12-24 15:46:07 f53c ajusta xyz:NET -0.553 -> -0.4736 @ 400.67 (32 $) realizado -4.00 $ [fill libro]
+2026-12-24 16:12:29 f53c ajusta io:ANTH -0.5299 -> -0.3574 @ 2844.43 (491 $) realizado -186.38 $ [fill]
+2026-12-24 16:15:00 f53c ajusta io:ANTH -0.3574 -> -0.3165 @ 2852.46 (117 $) realizado -44.52 $ [fill]
+2026-12-24 16:15:00 f53c ajusta io:ANTH -0.3165 -> -0.2517 @ 2853.67 (185 $) realizado -70.58 $ [fill libro]
