@@ -4150,3 +4150,5 @@
 2026-12-24 13:13:05 revisión de 8bae omitida: la API no respondió bien
 2026-12-24 14:11:07 escuchando 10 traders
 2026-12-24 15:00:05 f838 ajusta BTC +0.04164 -> +0.03223 @ 49045.5 (462 $) realizado +23.26 $ [fill]
+2026-12-24 15:46:07 f53c ajusta xyz:NET -0.7484 -> -0.553 @ 400.67 (78 $) realizado -9.84 $ [fill libro]
+2026-12-24 15:46:07 f53c ajusta xyz:NET -0.553 -> -0.4736 @ 400.67 (32 $) realizado -4.00 $ [fill libro]
