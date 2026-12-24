@@ -4138,3 +4138,8 @@
 2026-12-24 09:07:07 69b0 ajusta xyz:ANT -0.7344 -> -0.5903 @ 156.645 (23 $) realizado -0.69 $ [fill libro]
 2026-12-24 09:07:07 69b0 ajusta xyz:ANT -0.5903 -> -0.4456 @ 156.645 (23 $) realizado -0.69 $ [fill libro]
 2026-12-24 09:07:07 69b0 cierra xyz:ANT -0.4456 -> +0 @ 156.645 (70 $) realizado -2.13 $ [fill libro]
+2026-12-24 09:07:46 69b0 ZEC: no se opera en contra de su fill (+2.184 -> +2.15 evitado)
+2026-12-24 09:08:22 69b0 ajusta ZEC +2.184 -> +2.302 @ 729.084 (86 $) realizado +0.00 $ [fill libro]
+2026-12-24 09:08:22 69b0 ajusta ZEC +2.302 -> +2.315 @ 729.034 (9 $) realizado +0.00 $ [fill libro]
+2026-12-24 09:08:27 69b0 ajusta ZEC +2.315 -> +2.407 @ 729.034 (67 $) realizado +0.00 $ [fill libro]
+2026-12-24 09:08:28 69b0 ajusta ZEC +2.407 -> +2.536 @ 729.034 (94 $) realizado +0.00 $ [fill libro]
