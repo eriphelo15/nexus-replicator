@@ -4159,3 +4159,5 @@
 2026-12-24 16:57:51 modo simulado · capital 10000 $ · 10 traders · tamaño x3
 2026-12-24 16:57:52 escuchando 10 traders
 2026-12-24 18:17:12 jade cierra BTC +0.01321 -> +0 @ 48998.5 (647 $) realizado +17.55 $ [fill]
+2026-12-24 18:29:39 jade abre BTC +0 -> +0.01599 @ 48938.5 (782 $) realizado +0.00 $ [fill]
+2026-12-24 18:35:51 jade cierra BTC +0.01599 -> +0 @ 48532.7 (776 $) realizado -6.49 $ [fill]
