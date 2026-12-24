@@ -4131,3 +4131,10 @@
 2026-12-24 07:54:57 conexión perdida (InvalidStatus); reconecto en 30 s
 2026-12-24 07:55:37 conexión perdida (TimeoutError); reconecto en 30 s
 2026-12-24 07:56:07 escuchando 10 traders
+2026-12-24 09:07:06 69b0 ajusta xyz:ANT -6.438 -> -2.911 @ 156.645 (553 $) realizado -16.87 $ [fill libro]
+2026-12-24 09:07:07 69b0 ajusta xyz:ANT -2.911 -> -2.413 @ 156.645 (78 $) realizado -2.38 $ [fill libro]
+2026-12-24 09:07:07 69b0 ajusta xyz:ANT -2.413 -> -1.54 @ 156.645 (137 $) realizado -4.17 $ [fill libro]
+2026-12-24 09:07:07 69b0 ajusta xyz:ANT -1.54 -> -0.7344 @ 156.645 (126 $) realizado -3.85 $ [fill libro]
+2026-12-24 09:07:07 69b0 ajusta xyz:ANT -0.7344 -> -0.5903 @ 156.645 (23 $) realizado -0.69 $ [fill libro]
+2026-12-24 09:07:07 69b0 ajusta xyz:ANT -0.5903 -> -0.4456 @ 156.645 (23 $) realizado -0.69 $ [fill libro]
+2026-12-24 09:07:07 69b0 cierra xyz:ANT -0.4456 -> +0 @ 156.645 (70 $) realizado -2.13 $ [fill libro]
