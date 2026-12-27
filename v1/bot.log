@@ -4212,3 +4212,5 @@
 2026-12-27 08:25:11 69b0 ajusta BTC +0.09471 -> +0.06688 @ 49843.1 (1,387 $) realizado +18.83 $ [fill libro]
 2026-12-27 08:35:13 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-27 08:35:14 escuchando 10 traders
+2026-12-27 10:27:17 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-27 10:27:18 escuchando 10 traders
