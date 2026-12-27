@@ -4214,3 +4214,5 @@
 2026-12-27 08:35:14 escuchando 10 traders
 2026-12-27 10:27:17 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2026-12-27 10:27:18 escuchando 10 traders
+2026-12-27 12:39:52 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-27 12:39:53 escuchando 10 traders
