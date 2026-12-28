@@ -4268,3 +4268,5 @@
 2026-12-28 12:02:10 92ec abre xyz:SKHX +0 -> +0.2145 @ 836.763 (179 $) realizado +0.00 $ [fill libro]
 2026-12-28 12:02:11 92ec ajusta xyz:SKHX +0.2145 -> +0.4269 @ 836.763 (178 $) realizado +0.00 $ [fill libro]
 2026-12-28 12:02:11 92ec ajusta xyz:SKHX +0.4269 -> +0.5359 @ 836.793 (91 $) realizado +0.00 $ [fill libro]
+2026-12-28 13:08:17 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2026-12-28 13:08:19 escuchando 10 traders
