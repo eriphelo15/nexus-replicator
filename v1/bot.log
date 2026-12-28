@@ -4232,3 +4232,10 @@
 2026-12-28 06:04:48 escuchando 10 traders
 2026-12-28 07:33:13 f838 ajusta xyz:ANT -1.636 -> -2.015 @ 152.501 (58 $) realizado +0.00 $ [fill]
 2026-12-28 08:59:40 escuchando 10 traders
+2026-12-28 10:31:41 69b0 abre xyz:ANT +0 -> -0.1382 @ 153.21 (21 $) realizado +0.00 $ [fill libro]
+2026-12-28 10:31:42 69b0 ajusta xyz:ANT -0.1382 -> -0.3382 @ 153.21 (31 $) realizado +0.00 $ [fill libro]
+2026-12-28 10:31:53 69b0 ajusta xyz:ANT -0.3382 -> -0.8941 @ 153.21 (85 $) realizado +0.00 $ [fill libro]
+2026-12-28 10:31:55 69b0 ajusta xyz:ANT -0.8941 -> -1.069 @ 153.21 (27 $) realizado +0.00 $ [fill libro]
+2026-12-28 10:31:55 69b0 ajusta xyz:ANT -1.069 -> -1.259 @ 153.21 (29 $) realizado +0.00 $ [fill libro]
+2026-12-28 10:31:56 69b0 ajusta xyz:ANT -1.259 -> -1.665 @ 153.21 (62 $) realizado +0.00 $ [fill libro]
+2026-12-28 10:31:56 69b0 ajusta xyz:ANT -1.665 -> -2.347 @ 153.21 (105 $) realizado +0.00 $ [fill libro]
