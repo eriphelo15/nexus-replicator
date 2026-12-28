@@ -4265,3 +4265,6 @@
 2026-12-28 10:48:27 69b0 ajusta xyz:ANT -10.48 -> -11.23 @ 153.21 (116 $) realizado +0.00 $ [fill libro]
 2026-12-28 11:45:15 modo simulado · capital 10000 $ · 10 traders · tamaño x3
 2026-12-28 11:45:15 escuchando 10 traders
+2026-12-28 12:02:10 92ec abre xyz:SKHX +0 -> +0.2145 @ 836.763 (179 $) realizado +0.00 $ [fill libro]
+2026-12-28 12:02:11 92ec ajusta xyz:SKHX +0.2145 -> +0.4269 @ 836.763 (178 $) realizado +0.00 $ [fill libro]
+2026-12-28 12:02:11 92ec ajusta xyz:SKHX +0.4269 -> +0.5359 @ 836.793 (91 $) realizado +0.00 $ [fill libro]
