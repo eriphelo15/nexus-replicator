@@ -4307,3 +4307,6 @@
 2026-12-29 16:01:22 8bae ajusta xyz:BABA +1.883 -> +1.976 @ 82.0599 (8 $) realizado +0.00 $ [fill libro]
 2026-12-29 16:01:23 8bae ajusta xyz:BABA +1.976 -> +2.044 @ 82.0589 (6 $) realizado +0.00 $ [fill libro]
 2026-12-29 16:01:30 8bae ajusta xyz:BABA +2.044 -> +2.119 @ 82.0559 (6 $) realizado +0.00 $ [fill libro]
+2026-12-29 16:07:56 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-29 16:07:57 escuchando 10 traders
+2026-12-29 16:16:08 8bae cierra GMX +0.6983 -> +0 @ 6.78531 (5 $) realizado +0.41 $ [fill libro]
