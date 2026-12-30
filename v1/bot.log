@@ -4348,3 +4348,6 @@
 2026-12-30 03:28:47 modo simulado · capital 10000 $ · 10 traders · tamaño x3
 2026-12-30 03:28:47 escuchando 10 traders
 2026-12-30 06:18:40 escuchando 10 traders
+2026-12-30 07:36:12 69b0 ZEC: no se opera en contra de su fill (+2.536 -> +2.867 evitado)
+2026-12-30 07:36:13 69b0 ajusta ZEC +2.536 -> +2.001 @ 956.482 (512 $) realizado +100.77 $ [fill libro]
+2026-12-30 07:36:13 69b0 ajusta ZEC +2.001 -> +1.364 @ 956.482 (608 $) realizado +119.81 $ [fill libro]
