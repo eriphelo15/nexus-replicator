@@ -4384,3 +4384,7 @@
 2026-12-31 06:35:03 92ec abre ZEC +0 -> -0.3462 @ 1054.47 (365 $) realizado +0.00 $ [fill libro]
 2026-12-31 08:01:25 escuchando 10 traders
 2026-12-31 08:39:07 8bae ajusta YGG +1833 -> +1521 @ 0.0193973 (6 $) realizado +0.60 $ [fill libro]
+2026-12-31 08:49:13 8bae ajusta YGG +1521 -> +1259 @ 0.0194063 (5 $) realizado +0.51 $ [fill libro]
+2026-12-31 08:49:14 8bae ajusta YGG +1259 -> +956.6 @ 0.0194063 (6 $) realizado +0.58 $ [fill libro]
+2026-12-31 08:49:14 8bae ajusta YGG +956.6 -> +390.4 @ 0.0194063 (11 $) realizado +1.09 $ [fill libro]
+2026-12-31 08:49:14 8bae cierra YGG +390.4 -> +0 @ 0.0194063 (8 $) realizado +0.75 $ [fill libro]
