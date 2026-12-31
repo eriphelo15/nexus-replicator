@@ -4376,3 +4376,8 @@
 2026-12-31 06:06:22 8bae ajusta xyz:BABA +1.203 -> +1.142 @ 82.2025 (5 $) realizado -0.00 $ [fill]
 2026-12-31 06:09:12 8bae ajusta YGG +2.988e+04 -> +4639 @ 0.0193063 (487 $) realizado +46.21 $ [fill libro]
 2026-12-31 06:11:44 8bae ajusta SUSHI +4012 -> +340.4 @ 0.133563 (490 $) realizado +26.58 $ [fill libro]
+2026-12-31 06:13:17 8bae ajusta NXPC +1290 -> +115.5 @ 0.102599 (121 $) realizado +5.67 $ [fill libro]
+2026-12-31 06:13:17 8bae ajusta NXPC +115.5 -> +32.98 @ 0.102599 (8 $) realizado +0.40 $ [fill libro]
+2026-12-31 06:13:18 8bae cierra NXPC +32.98 -> +0 @ 0.102669 (3 $) realizado +0.16 $ [fill libro]
+2026-12-31 06:13:53 8bae cierra SUSHI +340.4 -> +0 @ 0.133473 (45 $) realizado +2.43 $ [fill libro]
+2026-12-31 06:14:13 8bae ajusta YGG +4639 -> +1833 @ 0.0193223 (54 $) realizado +5.18 $ [fill libro]
