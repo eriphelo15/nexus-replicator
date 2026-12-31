@@ -4367,3 +4367,5 @@
 2026-12-31 01:51:00 92ec abre BTC +0 -> -0.005439 @ 50850.6 (277 $) realizado +0.00 $ [fill libro]
 2026-12-31 02:26:54 escuchando 10 traders
 2026-12-31 02:34:52 92ec cierra BTC -0.005439 -> +0 @ 50916.4 (277 $) realizado -0.36 $ [fill]
+2026-12-31 05:12:08 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-31 05:12:08 escuchando 10 traders
