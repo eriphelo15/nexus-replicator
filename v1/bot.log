@@ -4425,3 +4425,5 @@
 2026-12-31 16:06:17 92ec cierra ZEC -0.3462 -> +0 @ 1013.58 (351 $) realizado +14.15 $ [fill]
 2026-12-31 16:33:04 modo simulado · capital 10000 $ · 10 traders · tamaño x3
 2026-12-31 16:33:04 escuchando 10 traders
+2026-12-31 17:36:41 92ec abre xyz:NBIS +0 -> +0.1436 @ 85.6923 (12 $) realizado +0.00 $ [fill libro]
+2026-12-31 17:36:42 92ec ajusta xyz:NBIS +0.1436 -> +5.393 @ 85.6793 (450 $) realizado +0.00 $ [fill libro]
