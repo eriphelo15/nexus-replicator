@@ -4369,3 +4369,10 @@
 2026-12-31 02:34:52 92ec cierra BTC -0.005439 -> +0 @ 50916.4 (277 $) realizado -0.36 $ [fill]
 2026-12-31 05:12:08 modo simulado · capital 10000 $ · 10 traders · tamaño x3
 2026-12-31 05:12:08 escuchando 10 traders
+2026-12-31 06:04:23 8bae ajusta xyz:BABA +2.119 -> +2.056 @ 82.2135 (5 $) realizado -0.00 $ [fill libro]
+2026-12-31 06:05:25 8bae ajusta xyz:BABA +2.056 -> +1.269 @ 82.2145 (65 $) realizado -0.01 $ [fill libro]
+2026-12-31 06:05:25 8bae ajusta xyz:BABA +1.269 -> +1.203 @ 82.2145 (5 $) realizado -0.00 $ [fill libro]
+2026-12-31 06:05:46 8bae ajusta NXPC +5405 -> +1290 @ 0.102449 (422 $) realizado +19.24 $ [fill libro]
+2026-12-31 06:06:22 8bae ajusta xyz:BABA +1.203 -> +1.142 @ 82.2025 (5 $) realizado -0.00 $ [fill]
+2026-12-31 06:09:12 8bae ajusta YGG +2.988e+04 -> +4639 @ 0.0193063 (487 $) realizado +46.21 $ [fill libro]
+2026-12-31 06:11:44 8bae ajusta SUSHI +4012 -> +340.4 @ 0.133563 (490 $) realizado +26.58 $ [fill libro]
