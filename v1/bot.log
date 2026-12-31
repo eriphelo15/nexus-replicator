@@ -4423,3 +4423,5 @@
 2026-12-31 15:39:26 ca7c cierra xyz:SP500 +0.01144 -> +0 @ 7252.01 (83 $) realizado -1.71 $ [fill]
 2026-12-31 15:41:01 f838 ajusta xyz:ANT -3.041 -> -3.28 @ 143.851 (34 $) realizado +0.00 $ [fill]
 2026-12-31 16:06:17 92ec cierra ZEC -0.3462 -> +0 @ 1013.58 (351 $) realizado +14.15 $ [fill]
+2026-12-31 16:33:04 modo simulado · capital 10000 $ · 10 traders · tamaño x3
+2026-12-31 16:33:04 escuchando 10 traders
