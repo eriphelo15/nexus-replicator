@@ -4438,3 +4438,13 @@
 2027-01-01 01:44:42 8bae xyz:THINK: no se opera en contra de su fill (-2.062 -> -2.005 evitado)
 2027-01-01 01:44:42 8bae xyz:THINK: no se opera en contra de su fill (-2.062 -> -2.009 evitado)
 2027-01-01 02:56:49 d469 VVV: no se opera en contra de su fill (-36.06 -> -29.88 evitado)
+2027-01-01 03:16:29 ca7c abre BTC +0 -> -0.002866 @ 49279.3 (141 $) realizado +0.00 $ [fill libro]
+2027-01-01 03:19:33 ca7c ajusta BTC -0.002866 -> -0.004289 @ 49259.4 (70 $) realizado +0.00 $ [fill libro]
+2027-01-01 03:19:33 ca7c ajusta BTC -0.004289 -> -0.006241 @ 49259.4 (96 $) realizado +0.00 $ [fill libro]
+2027-01-01 03:19:34 ca7c ajusta BTC -0.006241 -> -0.008573 @ 49260.4 (115 $) realizado +0.00 $ [fill libro]
+2027-01-01 03:20:34 ca7c ajusta BTC -0.008573 -> -0.01428 @ 49280.3 (281 $) realizado +0.00 $ [fill libro]
+2027-01-01 03:20:52 ca7c ajusta BTC -0.01428 -> -0.01998 @ 49294.3 (281 $) realizado +0.00 $ [fill libro]
+2027-01-01 03:23:39 ca7c ajusta BTC -0.01998 -> -0.02141 @ 49304.3 (71 $) realizado +0.00 $ [fill libro]
+2027-01-01 03:23:46 ca7c ajusta BTC -0.02141 -> -0.02219 @ 49304.3 (39 $) realizado +0.00 $ [fill libro]
+2027-01-01 03:23:57 ca7c ajusta BTC -0.02219 -> -0.02261 @ 49304.3 (21 $) realizado +0.00 $ [fill libro]
+2027-01-01 03:24:04 ca7c ajusta BTC -0.02261 -> -0.02281 @ 49304.3 (10 $) realizado +0.00 $ [fill libro]
