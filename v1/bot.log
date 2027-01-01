@@ -4494,3 +4494,6 @@
 2027-01-01 14:41:25 f838 ajusta VVV +2.806 -> +5.613 @ 37.6947 (106 $) realizado +0.00 $ [fill]
 2027-01-01 15:14:42 modo simulado · capital 10000 $ · 10 traders · tamaño x3
 2027-01-01 15:14:42 escuchando 10 traders
+2027-01-01 16:02:49 d469 VVV: no se opera en contra de su fill (-36.06 -> -24.53 evitado)
+2027-01-01 16:02:55 d469 VVV: no se opera en contra de su fill (-36.06 -> -24.67 evitado)
+2027-01-01 16:04:19 d469 VVV: no se opera en contra de su fill (-36.06 -> -24.3 evitado)
