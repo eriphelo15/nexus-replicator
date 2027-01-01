@@ -4448,3 +4448,8 @@
 2027-01-01 03:23:46 ca7c ajusta BTC -0.02141 -> -0.02219 @ 49304.3 (39 $) realizado +0.00 $ [fill libro]
 2027-01-01 03:23:57 ca7c ajusta BTC -0.02219 -> -0.02261 @ 49304.3 (21 $) realizado +0.00 $ [fill libro]
 2027-01-01 03:24:04 ca7c ajusta BTC -0.02261 -> -0.02281 @ 49304.3 (10 $) realizado +0.00 $ [fill libro]
+2027-01-01 03:24:49 ca7c ajusta BTC -0.02281 -> -0.02398 @ 49284.3 (58 $) realizado +0.00 $ [fill libro]
+2027-01-01 03:25:02 ca7c ajusta BTC -0.02398 -> -0.02853 @ 49284.3 (224 $) realizado +0.00 $ [fill libro]
+2027-01-01 03:27:17 ca7c ajusta BTC -0.02853 -> -0.02423 @ 49347.7 (212 $) realizado -0.28 $ [fill libro]
+2027-01-01 03:30:09 d469 VVV: no se opera en contra de su fill (-36.06 -> -29.74 evitado)
+2027-01-01 03:33:54 d469 VVV: no se opera en contra de su fill (-36.06 -> -29.54 evitado)
