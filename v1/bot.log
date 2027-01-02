@@ -4510,3 +4510,6 @@
 2027-01-02 05:03:36 f838 ajusta xyz:ANT -1.513 -> -2.338 @ 139.8 (115 $) realizado +0.00 $ [fill]
 2027-01-02 05:03:48 f838 cierra VVV +5.613 -> +0 @ 36.2162 (203 $) realizado -8.10 $ [fill]
 2027-01-02 05:23:21 escuchando 10 traders
+2027-01-02 05:50:36 8bae ajusta xyz:CRUSOE -1.482 -> -0.001829 @ 45.9779 (68 $) realizado +16.82 $ [fill libro]
+2027-01-02 05:51:38 8bae ajusta xyz:BABA +0.8798 -> +0.707 @ 80.6847 (14 $) realizado -0.27 $ [fill]
+2027-01-02 05:53:23 8bae ajusta xyz:BABA +0.707 -> +0.6417 @ 80.6748 (5 $) realizado -0.10 $ [fill libro]
