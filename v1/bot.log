@@ -4525,3 +4525,5 @@
 2027-01-02 08:16:09 escuchando 10 traders
 2027-01-02 08:51:40 conexión perdida (ConnectionClosedError); reconecto en 1 s
 2027-01-02 08:51:41 escuchando 10 traders
+2027-01-02 08:59:11 conexión perdida (ConnectionClosedError); reconecto en 1 s
+2027-01-02 08:59:13 escuchando 10 traders
